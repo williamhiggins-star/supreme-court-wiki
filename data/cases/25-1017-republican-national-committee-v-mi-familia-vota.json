@@ -4,7 +4,7 @@
   "title": "Republican National Committee v. Mi Familia Vota",
   "termYear": "2026",
   "argumentDate": "2026-12-08",
-  "transcriptUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1017.html",
+  "transcriptUrl": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-1017_1bo2.pdf",
   "docketStatus": "petition",
   "backgroundAndFacts": "Arizona passed laws requiring people who register to vote to provide documentary proof of U.S. citizenship—such as a passport or birth certificate—before they can be added to the voter rolls. Arizona also adopted procedures for identifying and removing noncitizens from its voter registration lists. Voter advocacy groups, including Mi Familia Vota and the Democratic National Committee, sued, arguing these measures conflict with federal law and make it harder for eligible citizens to register to vote.\n\nThe National Voter Registration Act (NVRA) of 1993 was designed to make voter registration easier by, among other things, creating a standardized federal registration form. The law says states must 'accept and use' this federal form. Arizona contends that its documentary proof-of-citizenship requirement is lawful because states have authority over their own elections and because confirming citizenship status is a legitimate government interest. The challengers argue that federal law preempts, or overrides, Arizona's additional documentation demands.\n\nThe Ninth Circuit Court of Appeals ruled against Arizona's proof-of-citizenship requirement, finding it inconsistent with federal law. The Republican National Committee, which supported Arizona's position, then petitioned the U.S. Supreme Court to review that decision. The Court agreed to hear the case, and it is scheduled for argument in December 2026. The United States government, under the current administration, filed a brief supporting the petitioner's position.",
   "legalQuestion": "Whether Arizona's requirement that voter registration applicants provide documentary proof of citizenship, and its practice of removing noncitizens from voter rolls, violate the National Voter Registration Act or the Constitution.",
@@ -20,7 +20,26 @@
         "Permitting noncitizens to remain on or be added to voter rolls undermines election integrity and public confidence in the democratic process.",
         "Arizona's law serves compelling state interests and is consistent with federal statutes that themselves require citizenship for voting in federal elections."
       ],
-      "keyExchanges": []
+      "keyExchanges": [
+        {
+          "justice": "Justice Kagan",
+          "question": "Isn't it basically asking us to read 'ineligible voters' the opposite way of what 100 out of 100 people would say that phrase means? Noncitizens are not eligible voters, so they are ineligible voters.",
+          "context": "This goes to the core of RNC's argument that the 90-day quiet period doesn't protect noncitizens from systematic removal.",
+          "significance": "Justice Kagan signaled deep skepticism of the RNC's textual argument, suggesting it requires an unnatural reading of plain statutory language without definitional support from Congress."
+        },
+        {
+          "justice": "Justice Jackson",
+          "question": "Isn't the purpose of the 90-day bar to prevent harm to eligible voters who might be mistakenly purged during that period, and wouldn't that problem occur whether states are removing noncitizens or formerly eligible voters?",
+          "context": "This challenges the RNC's claim that the 90-day bar was only meant to protect people who moved, not noncitizens.",
+          "significance": "Justice Jackson revealed she views the 90-day provision as functionally protecting eligible voters from collateral damage of error-prone purges regardless of the purge's target category."
+        },
+        {
+          "justice": "Justice Sotomayor",
+          "question": "You're asking that two different forms with different requirements be used for federal elections — if the federal form doesn't find proof of citizenship necessary, how can the state require something more for federal registration?",
+          "context": "This directly challenges Arizona's requirement of documentary proof of citizenship on its state form for federal election registration.",
+          "significance": "Justice Sotomayor indicated she views the dual-form system as fundamentally inconsistent with the NVRA's backstop design and the EAC's determination of what is necessary."
+        }
+      ]
     },
     {
       "party": "Mi Familia Vota, et al.",
@@ -32,7 +51,26 @@
         "The Ninth Circuit correctly found that Arizona's law is preempted by federal law, and the Supreme Court should affirm that ruling.",
         "Arizona's claimed interest in preventing noncitizen voting is not supported by evidence of widespread noncitizen registration and does not justify the significant burden imposed on eligible voters."
       ],
-      "keyExchanges": []
+      "keyExchanges": [
+        {
+          "justice": "Justice Gorsuch",
+          "question": "If someone here unlawfully cannot be an eligible registrant, how can that person be a voter of any kind — eligible, ineligible, or otherwise?",
+          "context": "This challenges respondents' argument that noncitizens on the rolls are 'ineligible voters' protected by the 90-day quiet period.",
+          "significance": "Justice Gorsuch revealed sympathy for the view that noncitizens fall entirely outside the statutory framework's concept of 'voters,' undermining respondents' textual argument."
+        },
+        {
+          "justice": "Chief Justice Roberts",
+          "question": "If you can't be a voter in the first place because you're a noncitizen, you're not in the universe at all — just like a fan isn't a player. Why would 'ineligible voter' apply to someone outside the pool entirely?",
+          "context": "This presses whether citizenship is an antecedent qualification that places noncitizens outside the category of 'voters' altogether.",
+          "significance": "Chief Justice Roberts signaled he may view citizenship as a threshold requirement that removes noncitizens from the statutory scheme's coverage, favoring petitioner's reading."
+        },
+        {
+          "justice": "Justice Barrett",
+          "question": "What kind of evidence could a state present to show that attestation is insufficient and documentary proof of citizenship is necessary, and what showing do you think the state could make?",
+          "context": "This tests the practical viability of respondents' standard requiring states to demonstrate attestation's insufficiency before requiring documentation.",
+          "significance": "Justice Barrett appeared uncertain whether respondents' proposed standard was workable, suggesting she might find the state's documentary proof requirement reasonable under a less demanding reading of 'necessary.'"
+        }
+      ]
     }
   ],
   "citedPrecedents": [
@@ -90,5 +128,6 @@
     "supremacy-clause"
   ],
   "processedAt": "2026-09-17T15:34:09.676Z",
-  "spotifyMatchStatus": "not_searched"
+  "spotifyMatchStatus": "matched",
+  "podcastEpisodeUrl": "https://open.spotify.com/episode/1PpFyk3j9PYq32sUryp9K9"
 }
