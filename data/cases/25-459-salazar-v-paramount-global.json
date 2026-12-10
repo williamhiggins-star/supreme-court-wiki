@@ -5,7 +5,7 @@
   "termYear": "2026",
   "argumentDate": "2026-10-14",
   "transcriptUrl": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-459_1a7d.pdf",
-  "docketStatus": "petition",
+  "docketStatus": "decided",
   "backgroundAndFacts": "Michael Salazar subscribed to 247Sports, a sports news and video website owned by Paramount Global. Like many websites, 247Sports installed a small piece of tracking code on its site called a 'Meta Pixel' — a tool created by Facebook's parent company, Meta, that automatically sends data about a user's activity to Meta when they visit a page. Salazar claims that when he watched videos on 247Sports, the pixel transmitted his Facebook ID and information about which videos he watched directly to Meta, all without his knowledge or consent.\n\nSalazar filed a class action lawsuit under the Video Privacy Protection Act (VPPA), a federal law passed in 1988 after a newspaper published Supreme Court nominee Robert Bork's video rental history. The VPPA makes it illegal for video tape service providers to knowingly disclose customers' personally identifiable information — including what videos they watch — to third parties without consent. Salazar argued that Paramount violated this law by allowing the Meta Pixel to send his viewing data to Facebook.\n\nThe federal district court dismissed the case, and the Sixth Circuit Court of Appeals affirmed that dismissal. The appeals court ruled that Salazar lacked 'standing' — the legal right to bring the lawsuit in federal court — because he had not shown a concrete, real-world injury. Simply having his data shared in violation of a federal statute, the Sixth Circuit held, was not enough on its own to get into court. Salazar then asked the Supreme Court to review the decision, arguing that a violation of a privacy law specifically designed to protect this kind of information is itself a sufficient injury.",
   "legalQuestion": "Whether a website visitor has standing to sue under the Video Privacy Protection Act when their video-viewing data was allegedly shared with Facebook via a tracking pixel, without showing any concrete harm beyond the statutory violation itself.",
   "significance": "This case will resolve a significant and long-running disagreement among federal appeals courts about when a person can sue in federal court for a privacy law violation. Some courts have held that the unauthorized disclosure of protected personal information is itself a concrete injury — especially when Congress specifically designated that information as off-limits. Other courts, like the Sixth Circuit here, require plaintiffs to show something more, such as emotional distress, financial harm, or misuse of the data. The Supreme Court's answer will determine whether tens of millions of Americans whose data may have been shared without consent can access the federal courts.\n\nThe stakes extend far beyond the VPPA. A ruling that statutory privacy violations alone are insufficient injuries could effectively gut enforcement of numerous federal privacy laws — including statutes protecting health information, financial data, and electronic communications — because individual victims rarely suffer documented financial harm from data disclosures. Conversely, a ruling in Salazar's favor could open the floodgates to class action litigation against virtually every major website that uses third-party tracking tools, which describes most of the internet. The enormous number of amicus briefs filed by media companies, retailers, tech giants, and civil liberties groups reflects how broadly this decision will be felt.",
@@ -129,5 +129,29 @@
   ],
   "processedAt": "2026-09-17T15:19:01.698Z",
   "spotifyMatchStatus": "matched",
-  "podcastEpisodeUrl": "https://open.spotify.com/episode/6KSCWfVtuPnNppIlYGl4QR"
+  "podcastEpisodeUrl": "https://open.spotify.com/episode/6KSCWfVtuPnNppIlYGl4QR",
+  "decisionDate": "2026-12-09",
+  "outcome": "Opinion filed. See: https://www.supremecourt.gov/opinions/26pdf/25-459_2d83.pdf",
+  "majorityAuthor": "gorsuch",
+  "concurrenceAuthors": [
+    "barrett"
+  ],
+  "petitionerWon": null,
+  "majorityJoinedBy": [
+    "roberts",
+    "thomas",
+    "alito",
+    "sotomayor",
+    "kagan",
+    "kavanaugh",
+    "barrett",
+    "jackson"
+  ],
+  "majorityOpinionSummary": "The Supreme Court unanimously held that under the Video Privacy Protection Act of 1988 (VPPA), a person qualifies as a \"consumer\" if they rent, purchase, or subscribe to any good or service from a video tape service provider — not just video-related goods or services. The case involved Michael Salazar, who subscribed to an email newsletter on Paramount's 247Sports website and alleged that Paramount violated the VPPA by using embedded tracking code (a \"Meta pixel\") to share his video-watching data with Facebook without his consent. The lower courts had dismissed his case, ruling that he wasn't a \"consumer\" because he hadn't subscribed to any video product. The Supreme Court reversed that decision.\n\nJustice Gorsuch, writing for the Court, explained that the words \"goods or services\" in the statute's definition of \"consumer\" carry their ordinary, broad meaning and are not limited to video goods or services. The Court pointed out that in a neighboring provision of the same sentence, Congress specifically used the phrase \"video materials or services\" when it wanted to narrow the focus to video content — proving Congress knew how to add that limitation and chose not to do so in the definition of \"consumer.\" The Court rejected Paramount's arguments that the statute's title, surrounding language, or common sense required reading \"video\" into the definition. However, the Court noted that just because someone qualifies as a consumer doesn't mean the Act protects all their information — it only protects information identifying a person as having requested or obtained specific video materials. The case was sent back to the lower courts, where Paramount can still raise other defenses it had not yet fully litigated.",
+  "concurringSummaries": [
+    {
+      "author": "barrett",
+      "summary": "Justice Barrett agreed with the Court's decision on the meaning of \"consumer\" but wrote separately to address a question the majority chose not to discuss: whether Salazar had legal \"standing\" — that is, whether he suffered a concrete enough injury to bring his case in federal court. She noted a split among lower courts on this issue and criticized the majority for staying silent on it.\n\nBarrett explained that courts have pointed to two traditional privacy-related legal wrongs (torts) as possible analogues for the kind of harm Salazar alleged. The first, \"publicity given to private life,\" requires that private information be shared widely with the public. Barrett sided with courts that say this tort doesn't fit cases like Salazar's, where data was shared only privately with Facebook, not broadcast to the world. The second tort, \"intrusion upon seclusion,\" focuses on the act of snooping itself — like wiretapping or eavesdropping — rather than on public disclosure. Barrett found this to be a much better fit, since Paramount's invisible tracking code secretly monitored what Salazar watched, similar to a hidden listening device. She concluded that Salazar does have standing based on the intrusion analogy, but urged the Court to give clearer guidance to lower courts wrestling with these questions."
+    }
+  ]
 }
