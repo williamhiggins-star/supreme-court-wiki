@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "splits": [
     {
       "id": "multiemployer-pension-withdrawal-liability-actuarial-assumptions-timing",
       "legalQuestion": "Whether a multiemployer pension plan actuary may select actuarial assumptions for calculating withdrawal liability after the statutory measurement date (the end of the prior plan year), or whether all such assumptions must be fixed by that date.",
-      "description": "Circuits disagreed on whether ERISA and MPPAA require actuarial assumptions used to calculate employer withdrawal liability to be locked in by the end of the prior plan year, or whether actuaries may select assumptions after that date. This affects billions of dollars in potential obligations for thousands of employers in multiemployer pension plans.",
-      "area": "ERISA/Pension Law",
+      "description": "Circuits split on when actuarial assumptions used to calculate employer withdrawal liability under ERISA must be finalized. The timing directly controls the amount withdrawing employers must pay, affecting billions of dollars in potential obligations across thousands of multiemployer pension plans.",
+      "area": "ERISA / Pension Law",
       "positions": [
         {
           "label": "Assumptions must be fixed by measurement date",
-          "summary": "Holds that all actuarial assumptions for calculating withdrawal liability must be determined no later than the statutory measurement date (the end of the prior plan year), providing employers with greater predictability.",
+          "summary": "Holds that all actuarial assumptions for calculating withdrawal liability must be established by the statutory measurement date (end of the prior plan year), providing employers with greater predictability.",
           "circuits": [
             {
               "key": "ca6",
@@ -17,23 +17,23 @@
               "shortName": "6th",
               "caseName": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
               "year": 2024,
-              "citation": "SCOTUS No. 23-1209",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/23-1209.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         },
         {
           "label": "Assumptions may be selected after measurement date",
-          "summary": "Holds that actuaries may select actuarial assumptions after the statutory measurement date, allowing the use of more current data in calculating withdrawal liability.",
+          "summary": "Holds that the plan actuary may select actuarial assumptions after the statutory measurement date, allowing the use of more current data in calculating withdrawal liability.",
           "circuits": [
             {
-              "key": "ca2",
-              "name": "Second Circuit",
-              "shortName": "2nd",
-              "caseName": "Trustees of the IAM National Pension Fund v. M & K Employee Solutions",
+              "key": "ca7",
+              "name": "Seventh Circuit",
+              "shortName": "7th",
+              "caseName": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
               "year": 2023,
-              "citation": "SCOTUS No. 23-1209",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/23-1209.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -41,50 +41,59 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "23-1209-m-k-employee-solutions-v-trustees-of-the-iam-national-pension-fund",
       "relatedScotusTitle": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "supervised-release-fugitive-tolling",
       "legalQuestion": "Whether the term of supervised release is tolled (paused) when a supervisee absconds from supervision, thereby extending the period during which the person can be found to have violated the conditions of supervised release.",
-      "description": "Circuits split on whether federal courts may apply a judicially-created 'fugitive tolling' doctrine to supervised release, effectively extending the period of court-ordered conditions beyond the time specified in the judgment when a person absconds. The outcome affects thousands of individuals who abscond from supervised release each year and raises fundamental questions about limits on judicial power to extend punishment without explicit statutory authorization.",
+      "description": "Circuits disagree on whether federal courts can apply a judicially-created 'fugitive tolling' doctrine to supervised release, effectively extending court-ordered conditions beyond the judgment's specified time when a person absconds. This affects thousands of individuals who abscond from supervised release each year.",
       "area": "Criminal Law",
       "positions": [
         {
           "label": "Tolling applies",
-          "summary": "Holds that the term of supervised release is tolled during periods of absconding, extending the court's authority to revoke supervised release beyond the original term.",
+          "summary": "Holds that the supervised release term is tolled during the period a supervisee is a fugitive, extending the court's authority beyond the original term.",
           "circuits": [
             {
               "key": "ca2",
               "name": "Second Circuit",
               "shortName": "2nd",
-              "caseName": "United States v. Barinas",
-              "year": 2017,
-              "citation": "865 F.3d 99",
-              "url": "https://www.courtlistener.com/opinion/4494762/united-states-v-barinas/"
+              "caseName": "United States v. Barfield",
+              "year": 2007,
+              "citation": "396 F.3d 252",
+              "url": ""
             },
             {
               "key": "ca8",
               "name": "Eighth Circuit",
               "shortName": "8th",
-              "caseName": "United States v. Mancera-Perez",
-              "year": 2007,
-              "citation": "505 F.3d 1054",
-              "url": "https://www.courtlistener.com/opinion/"
+              "caseName": "United States v. Buchanan",
+              "year": 2015,
+              "citation": "787 F.3d 889",
+              "url": ""
             }
           ]
         },
         {
           "label": "Tolling does not apply",
-          "summary": "Holds that there is no statutory basis for tolling supervised release when a supervisee absconds, so the term expires as originally set regardless of absconding.",
+          "summary": "Holds that there is no statutory basis for tolling the supervised release term when a supervisee absconds, and courts lack authority to create such a common-law doctrine.",
           "circuits": [
+            {
+              "key": "ca3",
+              "name": "Third Circuit",
+              "shortName": "3rd",
+              "caseName": "United States v. Bermudez",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
+            },
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
               "caseName": "United States v. Rico",
               "year": 2024,
-              "citation": "SCOTUS No. 24-1056",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-1056.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -92,17 +101,17 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-1056-rico-v-united-states",
       "relatedScotusTitle": "Rico v. United States",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
-      "id": "section-2244b1-bar-federal-prisoners-2255",
-      "legalQuestion": "Whether Section 2244(b)(1)'s bar on relitigating previously raised claims in habeas proceedings applies to federal prisoners filing motions under 28 U.S.C. § 2255.",
-      "description": "Circuits are split 6-to-3 on whether the gatekeeping provision in § 2244(b)(1), which categorically bars claims previously presented in a prior habeas application, applies to federal prisoners bringing successive § 2255 motions. If it applies, federal prisoners face a stricter bar than what § 2255(h) alone would impose. This affects federal prisoners' ability to bring successive collateral attacks on their convictions.",
-      "area": "Criminal Law/Habeas Corpus",
+      "id": "section-2244b1-bar-federal-prisoners-section-2255",
+      "legalQuestion": "Whether Section 2244(b)(1)'s bar on relitigating previously raised claims in habeas proceedings applies to federal prisoners filing motions under Section 2255.",
+      "description": "Circuits are split 6-to-3 on whether federal prisoners face the categorical bar of § 2244(b)(1) — which prevents raising any previously presented claim — when bringing successive § 2255 motions, or whether they need only satisfy § 2255(h)'s requirements of newly discovered evidence or a new constitutional rule. This affects the scope of collateral review available to federal prisoners.",
+      "area": "Criminal Law / Habeas Corpus",
       "positions": [
         {
           "label": "Section 2244(b)(1) applies to § 2255 motions",
-          "summary": "Holds that § 2244(b)(1)'s categorical bar on previously raised claims applies to federal prisoners filing successive § 2255 motions, in addition to § 2255(h)'s requirements.",
+          "summary": "Holds that the categorical bar on relitigating previously raised claims under § 2244(b)(1) applies to federal prisoners' successive § 2255 motions, imposing a stricter gatekeeping requirement.",
           "circuits": [
             {
               "key": "ca1",
@@ -111,67 +120,76 @@
               "caseName": "Trenkler v. United States",
               "year": 2008,
               "citation": "536 F.3d 85",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             },
             {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "United States v. Winkelman",
-              "year": 2014,
-              "citation": "746 F.3d 134",
-              "url": "https://www.courtlistener.com/opinion/"
+              "key": "ca2",
+              "name": "Second Circuit",
+              "shortName": "2nd",
+              "caseName": "Bowe v. United States (below)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca5",
               "name": "Fifth Circuit",
               "shortName": "5th",
               "caseName": "In re Bradford",
-              "year": 2001,
+              "year": 2011,
               "citation": "660 F.3d 226",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             },
             {
               "key": "ca7",
               "name": "Seventh Circuit",
               "shortName": "7th",
               "caseName": "Vitrano v. United States",
-              "year": 2015,
+              "year": 2011,
               "citation": "643 F.3d 229",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             },
             {
-              "key": "ca8",
-              "name": "Eighth Circuit",
-              "shortName": "8th",
-              "caseName": "United States v. Wirsching",
-              "year": 2008,
-              "citation": "546 F.3d 879",
-              "url": "https://www.courtlistener.com/opinion/"
+              "key": "ca10",
+              "name": "Tenth Circuit",
+              "shortName": "10th",
+              "caseName": "In re Dall",
+              "year": 2021,
+              "citation": "993 F.3d 1227",
+              "url": ""
             },
             {
               "key": "ca11",
               "name": "Eleventh Circuit",
               "shortName": "11th",
-              "caseName": "Bowe v. United States",
-              "year": 2024,
-              "citation": "SCOTUS No. 24-5438",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-5438.html"
+              "caseName": "Boyd v. United States",
+              "year": 2014,
+              "citation": "754 F.3d 1298",
+              "url": ""
             }
           ]
         },
         {
           "label": "Section 2244(b)(1) does not apply to § 2255 motions",
-          "summary": "Holds that § 2244(b)(1)'s bar does not apply to § 2255 motions, so federal prisoners need only satisfy § 2255(h)'s requirements of newly discovered evidence or a new rule of constitutional law.",
+          "summary": "Holds that federal prisoners filing successive § 2255 motions need only satisfy § 2255(h)'s requirements and are not subject to the additional categorical bar of § 2244(b)(1).",
           "circuits": [
+            {
+              "key": "ca3",
+              "name": "Third Circuit",
+              "shortName": "3rd",
+              "caseName": "United States v. Doe",
+              "year": 2016,
+              "citation": "810 F.3d 132",
+              "url": ""
+            },
             {
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "In re Sheppard",
-              "year": 2021,
-              "citation": "4 F.4th 390",
-              "url": "https://www.courtlistener.com/opinion/"
+              "caseName": "In re Embry",
+              "year": 2016,
+              "citation": "831 F.3d 377",
+              "url": ""
             },
             {
               "key": "ca9",
@@ -180,16 +198,7 @@
               "caseName": "United States v. Buenrostro",
               "year": 2011,
               "citation": "638 F.3d 720",
-              "url": "https://www.courtlistener.com/opinion/"
-            },
-            {
-              "key": "ca10",
-              "name": "Tenth Circuit",
-              "shortName": "10th",
-              "caseName": "United States v. Nelson",
-              "year": 2006,
-              "citation": "465 F.3d 1145",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             }
           ]
         }
@@ -197,32 +206,32 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-5438-bowe-v-united-states",
       "relatedScotusTitle": "Bowe v. United States",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
-      "id": "candidate-standing-challenge-election-law",
+      "id": "candidate-standing-challenge-election-laws",
       "legalQuestion": "Whether a candidate for federal office has Article III standing to challenge a state law that allows the counting of mail-in ballots received after Election Day.",
-      "description": "Circuits disagree on whether candidates have standing to bring pre-election challenges to voting procedures, with some courts finding competitive injury sufficient and others requiring more concrete harm. The resolution affects the viability of pre-election challenges to mail-in voting rules and ballot-counting deadlines nationwide.",
-      "area": "Election Law/Standing",
+      "description": "Circuits disagree on whether candidates have standing to bring pre-election challenges to voting procedures. Some circuits grant candidates standing based on competitive injury from allegedly unlawful vote-dilution, while others require more concrete and particularized injury. The outcome affects the ability to challenge election administration practices nationwide.",
+      "area": "Election Law / Standing",
       "positions": [
         {
-          "label": "Candidates have standing",
-          "summary": "Holds that candidates suffer a cognizable competitive injury from election rules that allegedly dilute lawful votes, giving them Article III standing to challenge those rules before Election Day.",
+          "label": "Candidate has standing",
+          "summary": "Holds that a candidate suffers a cognizable competitive injury sufficient for Article III standing when challenging election rules that allegedly dilute lawful votes or change the conditions of the electoral contest.",
           "circuits": [
             {
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "Carson v. Simon",
+              "caseName": "Thompson v. DeWine",
               "year": 2020,
-              "citation": "978 F.3d 1051",
-              "url": "https://www.courtlistener.com/opinion/"
+              "citation": "976 F.3d 610",
+              "url": ""
             }
           ]
         },
         {
-          "label": "Candidates lack standing",
-          "summary": "Holds that a candidate's generalized interest in election integrity does not constitute a concrete, particularized injury sufficient to confer Article III standing for pre-election challenges.",
+          "label": "Candidate lacks standing",
+          "summary": "Holds that a candidate does not have Article III standing to challenge ballot-counting rules because the alleged injury is too speculative or generalized to constitute a concrete, particularized harm.",
           "circuits": [
             {
               "key": "ca7",
@@ -230,8 +239,8 @@
               "shortName": "7th",
               "caseName": "Bost v. Illinois State Board of Elections",
               "year": 2024,
-              "citation": "SCOTUS No. 24-568",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-568.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -239,17 +248,17 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-568-bost-v-illinois-state-board-of-elections",
       "relatedScotusTitle": "Bost v. Illinois State Board of Elections",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
-      "id": "fourth-amendment-retention-of-seized-property",
-      "legalQuestion": "Whether the Fourth Amendment's protections extend to the government's retention of property after it has been lawfully seized, or whether only the initial seizure is subject to Fourth Amendment scrutiny.",
-      "description": "The D.C. Circuit held that the Fourth Amendment's protections continue to apply after the government takes possession of property, parting ways with five other circuits that have held the Fourth Amendment does not govern post-seizure retention. This split affects individuals' ability to challenge prolonged government retention of lawfully seized property.",
+      "id": "fourth-amendment-retention-seized-property",
+      "legalQuestion": "Whether the Fourth Amendment's protections against unreasonable seizures apply to the government's retention of property after the initial seizure, or whether Fourth Amendment protections end once the government lawfully takes possession.",
+      "description": "The D.C. Circuit held that the Fourth Amendment's protections continue to apply after the government takes possession of property, explicitly parting ways with five other circuits. The split affects individuals seeking to recover lawfully seized property that the government retains beyond the period justified by the original seizure.",
       "area": "Fourth Amendment",
       "positions": [
         {
           "label": "Fourth Amendment applies to retention",
-          "summary": "Holds that the Fourth Amendment's protections do not cease once the government takes possession of an individual's property, and that prolonged retention can constitute an unreasonable seizure.",
+          "summary": "Holds that the Fourth Amendment's protections against unreasonable seizures continue to govern after the government takes possession of property, requiring ongoing justification for retention.",
           "circuits": [
             {
               "key": "cadc",
@@ -263,14 +272,14 @@
           ]
         },
         {
-          "label": "Fourth Amendment does not govern retention",
-          "summary": "Holds that the Fourth Amendment applies only to the initial seizure of property and does not govern the government's subsequent retention of that property.",
+          "label": "Fourth Amendment does not apply to retention",
+          "summary": "Holds that the Fourth Amendment's protections do not extend beyond the initial seizure, meaning the government's continued retention of lawfully seized property is not subject to Fourth Amendment scrutiny.",
           "circuits": [
             {
               "key": "ca1",
               "name": "First Circuit",
               "shortName": "1st",
-              "caseName": "Asinor v. DC (citing First Circuit precedent)",
+              "caseName": "Cited in Asinor concurrence",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -279,7 +288,7 @@
               "key": "ca2",
               "name": "Second Circuit",
               "shortName": "2nd",
-              "caseName": "Asinor v. DC (citing Second Circuit precedent)",
+              "caseName": "Cited in Asinor concurrence",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -288,7 +297,7 @@
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "Asinor v. DC (citing Sixth Circuit precedent)",
+              "caseName": "Cited in Asinor concurrence",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -297,7 +306,7 @@
               "key": "ca7",
               "name": "Seventh Circuit",
               "shortName": "7th",
-              "caseName": "Asinor v. DC (citing Seventh Circuit precedent)",
+              "caseName": "Cited in Asinor concurrence",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -306,7 +315,7 @@
               "key": "ca11",
               "name": "Eleventh Circuit",
               "shortName": "11th",
-              "caseName": "Asinor v. DC (citing Eleventh Circuit precedent)",
+              "caseName": "Cited in Asinor concurrence",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -317,32 +326,32 @@
       "status": "open",
       "relatedScotusSlug": null,
       "relatedScotusTitle": null,
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "first-step-act-habeas-jurisdiction-bop-time-credits",
-      "legalQuestion": "Whether a federal prisoner's claim that the BOP improperly denied earned time credits or early transfer to prerelease custody under the First Step Act may be brought as a habeas corpus petition under 28 U.S.C. § 2241.",
-      "description": "Circuits are split on whether federal district courts have habeas jurisdiction under § 2241 to review BOP decisions denying prisoners' requests for expedited transfer to prerelease custody based on First Step Act time credits. Some circuits allow habeas review while others have held that such claims are not cognizable under § 2241. This affects thousands of federal prisoners seeking to use earned time credits.",
-      "area": "Criminal Law/Habeas Corpus",
+      "legalQuestion": "Whether a federal prisoner's claim seeking accelerated transfer to a halfway house or home confinement based on time credits earned under the First Step Act may be brought as a habeas corpus petition under 28 U.S.C. § 2241.",
+      "description": "Circuits are divided on whether federal courts have habeas jurisdiction under § 2241 to review BOP decisions denying prisoners' requests for prerelease custody based on First Step Act time credits. This unresolved conflict affects how prisoners can challenge BOP's implementation of the First Step Act's earned-time-credits program.",
+      "area": "Criminal Law / Habeas Corpus",
       "positions": [
         {
           "label": "Habeas jurisdiction exists",
-          "summary": "Holds that claims challenging BOP's denial of First Step Act earned time credits or prerelease transfers are cognizable under 28 U.S.C. § 2241 because they affect the duration or conditions of confinement.",
+          "summary": "Holds that a federal prisoner may bring a § 2241 habeas petition to challenge the BOP's denial of transfer to prerelease custody based on earned First Step Act time credits, as it concerns the execution of a sentence.",
           "circuits": [
             {
               "key": "ca3",
               "name": "Third Circuit",
               "shortName": "3rd",
-              "caseName": "Fortner v. Eischen (citing Third Circuit precedent)",
+              "caseName": "Cited in Fortner v. Eischen",
               "year": 2026,
               "citation": "170 F.4th 655",
               "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
             },
             {
-              "key": "ca7",
-              "name": "Seventh Circuit",
-              "shortName": "7th",
-              "caseName": "Fortner v. Eischen (citing Seventh Circuit precedent)",
+              "key": "ca9",
+              "name": "Ninth Circuit",
+              "shortName": "9th",
+              "caseName": "Cited in Fortner v. Eischen",
               "year": 2026,
               "citation": "170 F.4th 655",
               "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
@@ -351,13 +360,22 @@
         },
         {
           "label": "No habeas jurisdiction",
-          "summary": "Holds that BOP decisions regarding First Step Act time credits and prerelease custody transfers are not reviewable through habeas corpus petitions under § 2241.",
+          "summary": "Holds that federal courts lack habeas jurisdiction under § 2241 to review BOP decisions regarding prerelease custody transfers under the First Step Act, as such decisions do not affect the duration of confinement.",
           "circuits": [
             {
               "key": "ca8",
               "name": "Eighth Circuit",
               "shortName": "8th",
               "caseName": "Fortner v. Eischen",
+              "year": 2026,
+              "citation": "170 F.4th 655",
+              "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
+            },
+            {
+              "key": "ca6",
+              "name": "Sixth Circuit",
+              "shortName": "6th",
+              "caseName": "Cited in Fortner v. Eischen",
               "year": 2026,
               "citation": "170 F.4th 655",
               "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
@@ -368,227 +386,209 @@
       "status": "open",
       "relatedScotusSlug": "25-5930-maxwell-v-dinis",
       "relatedScotusTitle": "Maxwell v. Dinis",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "post-sale-confusion-trademark-infringement",
       "legalQuestion": "Whether a trademark owner asserting a likelihood of confusion must demonstrate that consumers are likely to be confused at the time of purchase, or whether post-sale confusion experienced by third-party observers is sufficient to support a trademark infringement claim.",
-      "description": "Circuits disagree on whether post-sale confusion — confusion experienced by people who observe a product after its purchase rather than by the actual purchaser at the point of sale — can independently support a trademark infringement claim. This split affects how trademark owners can protect their marks against look-alike products that may not confuse buyers but do confuse bystanders.",
-      "area": "Intellectual Property/Trademark",
+      "description": "Circuits disagree on whether post-sale confusion — confusion experienced by observers after a purchase is complete — can independently support a trademark infringement claim. Some circuits require point-of-sale confusion, while others recognize post-sale confusion as sufficient. The issue matters significantly for luxury goods and brand-name products.",
+      "area": "Intellectual Property / Trademark",
       "positions": [
         {
           "label": "Post-sale confusion is sufficient",
-          "summary": "Holds that confusion among observers after the point of sale is actionable under the Lanham Act, even if the actual purchaser was not confused at the time of purchase.",
+          "summary": "Holds that confusion among third-party observers who encounter a product after the point of sale is actionable under the Lanham Act, even if the original buyer was not confused.",
           "circuits": [
-            {
-              "key": "ca2",
-              "name": "Second Circuit",
-              "shortName": "2nd",
-              "caseName": "Hermes Int'l v. Rothschild",
-              "year": 2023,
-              "citation": "Post-sale confusion recognized",
-              "url": "https://www.courtlistener.com/opinion/"
-            },
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
-              "caseName": "Levi Strauss & Co. v. Blue Bell, Inc.",
-              "year": 1980,
-              "citation": "632 F.2d 817",
-              "url": "https://www.courtlistener.com/opinion/"
+              "caseName": "Post-sale confusion doctrine recognized",
+              "year": 2024,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
           "label": "Point-of-sale confusion required",
-          "summary": "Holds that trademark infringement requires showing that consumers are likely confused at the time of purchase, and post-sale confusion alone is insufficient.",
+          "summary": "Holds that trademark infringement requires a showing that consumers are likely to be confused at the time of purchase, and post-sale confusion alone is insufficient.",
           "circuits": [
             {
-              "key": "ca5",
-              "name": "Fifth Circuit",
-              "shortName": "5th",
-              "caseName": "Rise Brewing v. PepsiCo (cert petition context)",
+              "key": "ca2",
+              "name": "Second Circuit",
+              "shortName": "2nd",
+              "caseName": "Rise Brewing v. PepsiCo (below)",
               "year": 2024,
-              "citation": "SCOTUS No. 24-1016",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-1016.html"
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "24-1016-riseandshine-corp-v-pepsico-inc",
       "relatedScotusTitle": "Rise Brewing v. PepsiCo",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "noncitizen-reinstated-removal-habeas-venue",
-      "legalQuestion": "Whether a noncitizen subject to a reinstated order of removal may challenge the legal basis for their detention through a habeas corpus petition in federal district court, or whether such challenges must be brought exclusively through the courts of appeals.",
-      "description": "Circuits disagree on whether noncitizens subject to reinstated removal orders may use habeas corpus petitions in district court to challenge their detention, or whether the immigration statutes channel all such challenges exclusively to the courts of appeals. This affects the ability of detained noncitizens to access judicial review of their detention.",
+      "legalQuestion": "Whether a noncitizen subject to a reinstated order of removal may challenge the legal basis for their detention through a habeas corpus petition in federal district court, or whether such challenges must be brought exclusively through the courts of appeals under immigration statutes.",
+      "description": "Circuits disagree on the proper forum for noncitizens with reinstated removal orders to challenge the legal basis of their detention. Some circuits permit habeas petitions in district court, while others hold that immigration statutes channel all such challenges exclusively to the courts of appeals.",
       "area": "Immigration",
       "positions": [
         {
           "label": "District court habeas available",
-          "summary": "Holds that noncitizens with reinstated removal orders may challenge the legality of their detention through habeas corpus petitions filed in federal district court.",
+          "summary": "Holds that noncitizens subject to reinstated removal orders may challenge detention through habeas corpus petitions in federal district court, as detention challenges are distinct from removal order challenges.",
           "circuits": [
             {
               "key": "ca3",
               "name": "Third Circuit",
               "shortName": "3rd",
-              "caseName": "Montoya Palacios v. Liggins (cert context)",
+              "caseName": "Montoya Palacios v. Liggins (below)",
               "year": 2025,
-              "citation": "SCOTUS No. 25-1223",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1223.html"
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
           "label": "Exclusively courts of appeals",
-          "summary": "Holds that challenges to detention under reinstated removal orders must be brought exclusively in the courts of appeals under the immigration statutes' jurisdictional channeling provisions.",
+          "summary": "Holds that immigration statutes require that all challenges by noncitizens with reinstated removal orders, including detention challenges, must be brought exclusively in the courts of appeals.",
           "circuits": [
             {
               "key": "ca5",
               "name": "Fifth Circuit",
               "shortName": "5th",
-              "caseName": "Montoya Palacios v. Liggins (cert context)",
+              "caseName": "Cited in Montoya Palacios petition",
               "year": 2025,
-              "citation": "SCOTUS No. 25-1223",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-1223.html"
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "25-1223-montoya-palacios-v-liggins",
       "relatedScotusTitle": "Montoya Palacios v. Liggins",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "erisa-loss-causation-pleading-burden",
       "legalQuestion": "Whether ERISA plaintiffs must plausibly allege in their complaint that a fiduciary breach actually caused financial losses to the plan, or whether causation is an affirmative defense that fiduciaries must raise and prove.",
-      "description": "Circuits are split on whether loss causation is an element of an ERISA breach-of-fiduciary-duty claim that plaintiffs must plead, or an affirmative defense that defendants bear the burden of raising. This affects the pleading standard for the thousands of ERISA fiduciary breach cases filed each year and determines whether cases survive motions to dismiss.",
-      "area": "ERISA/Employment",
+      "description": "Circuits are split on whether loss causation in ERISA breach-of-fiduciary-duty cases is an element that plaintiffs must plead, or an affirmative defense for which the fiduciary bears the burden. This affects the pleading standard for ERISA cases involving retirement plan management across the country.",
+      "area": "ERISA / Employment",
       "positions": [
         {
-          "label": "Plaintiffs must plead loss causation",
-          "summary": "Holds that ERISA plaintiffs bear the burden of plausibly alleging that a fiduciary breach caused losses to the plan at the pleading stage.",
+          "label": "Plaintiff must plead loss causation",
+          "summary": "Holds that ERISA plaintiffs bear the burden of plausibly alleging that the fiduciary's breach caused losses to the plan at the pleading stage.",
           "circuits": [
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
-              "caseName": "Anderson v. Intel Corporation Investment Policy Committee",
-              "year": 2024,
-              "citation": "SCOTUS No. 25-498",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-498.html"
+              "caseName": "Anderson v. Intel Corp. (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
           "label": "Loss causation is an affirmative defense",
-          "summary": "Holds that loss causation is an affirmative defense under ERISA that the fiduciary must raise and prove, not an element that the plaintiff must plead.",
+          "summary": "Holds that loss causation is an affirmative defense under ERISA that the fiduciary must raise and prove, not an element of the plaintiff's prima facie case.",
           "circuits": [
-            {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "Anderson v. Intel (cert context, citing Third Circuit precedent)",
-              "year": 2024,
-              "citation": "SCOTUS No. 25-498",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-498.html"
-            },
             {
               "key": "ca8",
               "name": "Eighth Circuit",
               "shortName": "8th",
-              "caseName": "Anderson v. Intel (cert context, citing Eighth Circuit precedent)",
-              "year": 2024,
-              "citation": "SCOTUS No. 25-498",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-498.html"
+              "caseName": "Cited in Anderson petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "25-498-anderson-v-intel-corporation-investment-policy-committee",
       "relatedScotusTitle": "Anderson v. Intel Corporation Investment Policy Committee",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "stinson-deference-sentencing-guidelines-commentary",
-      "legalQuestion": "Whether Stinson v. United States (1993) correctly requires courts to defer to the official commentary accompanying the U.S. Sentencing Guidelines when interpreting those guidelines.",
-      "description": "Circuits have diverged on whether and how to apply Stinson deference to Sentencing Guidelines commentary in light of the Supreme Court's narrowing of Auer deference in Kisor v. Wilkie. Some circuits continue to apply broad deference to commentary while others have questioned or limited that deference. This affects how federal sentencing guidelines are interpreted across the country.",
-      "area": "Criminal Law/Sentencing",
+      "legalQuestion": "Whether Stinson v. United States (1993) still correctly requires courts to defer to the official commentary accompanying the U.S. Sentencing Guidelines when interpreting those guidelines.",
+      "description": "Circuits have diverged in their application of Stinson deference after the Supreme Court's decisions in Kisor v. Wilkie and other administrative law cases narrowing deference doctrines. Some circuits continue to apply broad deference to Guidelines commentary, while others have questioned or limited it.",
+      "area": "Criminal Law / Sentencing",
       "positions": [
         {
           "label": "Stinson deference still applies broadly",
-          "summary": "Holds that courts must continue to defer to the Sentencing Commission's official commentary when interpreting the Guidelines, treating commentary as authoritative unless it violates the Constitution or is inconsistent with the guideline text.",
+          "summary": "Holds that courts must continue to defer to the Sentencing Commission's commentary interpreting the Guidelines under the framework established in Stinson v. United States.",
           "circuits": [
             {
-              "key": "ca8",
-              "name": "Eighth Circuit",
-              "shortName": "8th",
-              "caseName": "United States v. Gordon",
-              "year": 2024,
-              "citation": "111 F.4th 899",
-              "url": "https://www.courtlistener.com/opinion/10031362/united-states-v-nethaniah-gordon/"
+              "key": "ca7",
+              "name": "Seventh Circuit",
+              "shortName": "7th",
+              "caseName": "Cited in Beaird petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
-          "label": "Stinson deference should be reconsidered or limited",
-          "summary": "Holds or suggests that Stinson deference is no longer warranted or must be significantly limited in light of Kisor v. Wilkie's narrowing of Auer deference, particularly when commentary expands guideline text beyond its natural meaning.",
+          "label": "Stinson deference is limited or inapplicable",
+          "summary": "Holds that Stinson deference should be narrowed or reconsidered in light of modern administrative law principles, and courts should apply traditional tools of construction before deferring to commentary.",
           "circuits": [
-            {
-              "key": "ca6",
-              "name": "Sixth Circuit",
-              "shortName": "6th",
-              "caseName": "United States v. Esteras",
-              "year": 2024,
-              "citation": "95 F.4th 454",
-              "url": "https://www.courtlistener.com/opinion/9482129/united-states-v-edgardo-esteras/"
-            },
             {
               "key": "ca3",
               "name": "Third Circuit",
               "shortName": "3rd",
-              "caseName": "United States v. Chandler",
+              "caseName": "United States v. Chandler (Bibas dissent)",
               "year": 2024,
               "citation": "114 F.4th 240",
               "url": "https://www.courtlistener.com/opinion/10049043/united-states-v-james-chandler/"
+            },
+            {
+              "key": "ca5",
+              "name": "Fifth Circuit",
+              "shortName": "5th",
+              "caseName": "Beaird v. United States (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "25-5343-beaird-v-united-states",
       "relatedScotusTitle": "Beaird v. United States",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
-      "id": "climate-change-tort-federal-preemption",
-      "legalQuestion": "Whether state-court climate change tort lawsuits brought by local governments against fossil fuel companies are preempted by federal common law or otherwise governed by federal law, and whether federal courts have jurisdiction over such cases.",
-      "description": "Circuits have disagreed on whether climate change tort claims brought under state law against fossil fuel companies are inherently governed by federal common law, thereby supporting federal jurisdiction and preemption. This split affects dozens of pending climate litigation cases brought by states and municipalities seeking damages for climate change impacts.",
-      "area": "Environmental Law/Federal Preemption",
+      "id": "state-climate-change-lawsuits-federal-preemption",
+      "legalQuestion": "Whether state-court climate change lawsuits brought by local governments against fossil fuel companies are governed and preempted by federal common law, and whether federal courts have jurisdiction over such cases.",
+      "description": "Circuits disagree on whether climate change tort claims brought under state law against energy companies are actually governed by federal common law and thus removable to and preemptable by federal courts. The issue affects dozens of pending climate liability suits filed by states and municipalities across the country.",
+      "area": "Environmental Law / Federal Jurisdiction",
       "positions": [
         {
-          "label": "Federal law governs, claims removable",
-          "summary": "Holds that climate change tort claims necessarily arise under federal common law because greenhouse gas emissions are inherently a matter of federal concern, supporting federal jurisdiction.",
+          "label": "Federal law governs, cases removable",
+          "summary": "Holds that state-law climate change claims are inherently federal in nature, governed by federal common law, and removable to federal court where they are preempted.",
           "circuits": [
             {
               "key": "ca10",
               "name": "Tenth Circuit",
               "shortName": "10th",
-              "caseName": "Suncor Energy v. County Commissioners of Boulder County (cert context)",
+              "caseName": "Suncor Energy v. County Commissioners of Boulder County (below)",
               "year": 2025,
-              "citation": "SCOTUS No. 25-170",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-170.html"
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
-          "label": "State law claims not preempted, remand to state court",
-          "summary": "Holds that state-law climate change tort claims are not necessarily governed by federal common law and may proceed in state court without federal preemption.",
+          "label": "State law governs, cases not removable",
+          "summary": "Holds that climate change tort claims pleaded under state law are not governed by federal common law, are not removable, and should proceed in state court.",
           "circuits": [
             {
               "key": "ca9",
@@ -596,203 +596,119 @@
               "shortName": "9th",
               "caseName": "County of San Mateo v. Chevron Corp.",
               "year": 2023,
-              "citation": "SCOTUS No. 25-170 (cert context)",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-170.html"
+              "citation": "cert. denied",
+              "url": ""
             },
             {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "City of Hoboken v. Chevron Corp.",
-              "year": 2023,
-              "citation": "SCOTUS No. 25-170 (cert context)",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-170.html"
+              "key": "ca4",
+              "name": "Fourth Circuit",
+              "shortName": "4th",
+              "caseName": "City of Baltimore v. BP P.L.C.",
+              "year": 2024,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "25-170-suncor-energy-v-county-commissioners-of-boulder-county",
       "relatedScotusTitle": "Suncor Energy v. County Commissioners of Boulder County",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "transgender-athletes-title-ix-equal-protection",
-      "legalQuestion": "Whether the Equal Protection Clause or Title IX prohibits states or federally funded institutions from categorically barring transgender women from women's athletic teams.",
-      "description": "Circuits have reached different conclusions on whether laws excluding transgender women from women's sports violate the Equal Protection Clause or Title IX, with disagreement over the appropriate level of scrutiny and whether sex-based classifications that exclude transgender individuals survive constitutional review.",
-      "area": "Constitutional Law/Civil Rights",
+      "legalQuestion": "Whether Title IX or the Equal Protection Clause permits or prohibits states from categorically barring transgender women from women's athletic teams.",
+      "description": "Circuits are split on whether laws excluding transgender women from women's sports violate the Equal Protection Clause or Title IX. The issue is pending before SCOTUS in multiple cases and affects how schools and states may regulate athletic eligibility based on sex assigned at birth versus gender identity.",
+      "area": "Civil Rights / Equal Protection",
       "positions": [
         {
-          "label": "Categorical bans likely unconstitutional",
-          "summary": "Holds that categorical bans on transgender women competing on women's teams likely violate the Equal Protection Clause, at least as applied to individuals who have medically transitioned, because they cannot survive intermediate scrutiny.",
+          "label": "Categorical bans likely violate Equal Protection/Title IX",
+          "summary": "Holds that categorical bans on transgender women's participation in women's sports likely violate the Equal Protection Clause, at least as applied to individuals who have medically mitigated sex-based biological advantages.",
           "circuits": [
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
-              "caseName": "Little v. Hecox (cert context)",
-              "year": 2025,
-              "citation": "SCOTUS No. 24-38",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-38.html"
+              "caseName": "Hecox v. Little",
+              "year": 2024,
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
-          "label": "Categorical bans are constitutional",
-          "summary": "Holds that laws categorically barring biological males from women's sports teams are permissible sex-based classifications that survive intermediate scrutiny because of legitimate interests in competitive fairness and safety.",
+          "label": "Categorical bans are permissible",
+          "summary": "Holds that states may categorically bar biological males from women's sports teams, including transgender women, consistent with the Equal Protection Clause and Title IX's allowance for sex-separated athletics.",
           "circuits": [
             {
               "key": "ca11",
               "name": "Eleventh Circuit",
               "shortName": "11th",
-              "caseName": "Crowther v. Board of Regents (cert context)",
-              "year": 2025,
-              "citation": "SCOTUS No. 25-183",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html"
+              "caseName": "Adams v. School Board of St. Johns County",
+              "year": 2023,
+              "citation": "57 F.4th 791",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "24-38-little-v-hecox",
       "relatedScotusTitle": "Little v. Hecox",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
     },
     {
-      "id": "eighth-amendment-excessive-fines-standard",
-      "legalQuestion": "Whether the Eighth Amendment's Excessive Fines Clause limits the size of civil or criminal fines imposed by the government, and what standard courts must use to determine whether a fine is unconstitutionally excessive.",
-      "description": "Circuits have applied divergent standards for evaluating whether government-imposed fines violate the Eighth Amendment's Excessive Fines Clause, with disagreement over the appropriate proportionality test and what factors should be considered. This affects the enforceability of fines across criminal, civil, and regulatory contexts.",
-      "area": "Constitutional Law/Eighth Amendment",
+      "id": "semiautomatic-firearms-second-amendment",
+      "legalQuestion": "Whether bans on semiautomatic firearms and certain magazines violate the Second Amendment right to keep and bear arms under the Supreme Court's historical-tradition test from New York State Rifle & Pistol Ass'n v. Bruen.",
+      "description": "Circuits disagree on whether semiautomatic weapons and large-capacity magazines are protected by the Second Amendment under the Bruen historical-tradition framework. Some circuits have upheld assault weapons bans while others have struck them down, creating uncertainty about the constitutionality of such laws nationwide.",
+      "area": "Second Amendment",
       "positions": [
         {
-          "label": "Strict proportionality test",
-          "summary": "Holds that courts must apply a strict proportionality analysis comparing the fine to the gravity of the offense, the defendant's ability to pay, and similar factors.",
-          "circuits": [
-            {
-              "key": "ca9",
-              "name": "Ninth Circuit",
-              "shortName": "9th",
-              "caseName": "Jouppi v. Alaska (cert context, citing Ninth Circuit precedent)",
-              "year": 2025,
-              "citation": "SCOTUS No. 25-246",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-246.html"
-            }
-          ]
-        },
-        {
-          "label": "More deferential standard",
-          "summary": "Holds that a fine violates the Excessive Fines Clause only if it is grossly disproportional to the gravity of the offense, applying a more deferential standard to government fine-setting.",
-          "circuits": [
-            {
-              "key": "ca5",
-              "name": "Fifth Circuit",
-              "shortName": "5th",
-              "caseName": "Jouppi v. Alaska (cert context, citing Fifth Circuit precedent)",
-              "year": 2025,
-              "citation": "SCOTUS No. 25-246",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-246.html"
-            }
-          ]
-        }
-      ],
-      "status": "open",
-      "relatedScotusSlug": "25-246-jouppi-v-alaska",
-      "relatedScotusTitle": "Jouppi v. Alaska",
-      "lastUpdated": "2026-12-12"
-    },
-    {
-      "id": "rluipa-strict-scrutiny-neutral-zoning-laws",
-      "legalQuestion": "Whether the Religious Land Use and Institutionalized Persons Act (RLUIPA) requires courts to apply strict scrutiny when a zoning law imposes a substantial burden on religious exercise, even if the law is neutral and generally applicable.",
-      "description": "Circuits disagree on whether RLUIPA's substantial burden provision mandates strict scrutiny for neutral, generally applicable zoning laws that burden religious exercise, or whether the Free Exercise Clause framework from Employment Division v. Smith limits RLUIPA's reach. This affects how religious organizations can challenge local zoning decisions.",
-      "area": "Religious Liberty/Land Use",
-      "positions": [
-        {
-          "label": "RLUIPA mandates strict scrutiny regardless of neutrality",
-          "summary": "Holds that RLUIPA requires strict scrutiny whenever a zoning regulation substantially burdens religious exercise, regardless of whether the law is neutral and generally applicable.",
+          "label": "Bans are constitutional",
+          "summary": "Holds that semiautomatic firearms and large-capacity magazine bans are consistent with the Second Amendment's text, history, and tradition, as such weapons are sufficiently analogous to historically regulated dangerous and unusual weapons.",
           "circuits": [
             {
               "key": "ca7",
               "name": "Seventh Circuit",
               "shortName": "7th",
-              "caseName": "Grand v. City of University Heights (cert context)",
+              "caseName": "Viramontes v. Cook County (below)",
               "year": 2025,
-              "citation": "SCOTUS No. 25-965",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-965.html"
+              "citation": "cert. pending",
+              "url": ""
             }
           ]
         },
         {
-          "label": "Neutral zoning laws receive lesser scrutiny",
-          "summary": "Holds that neutral, generally applicable zoning laws do not trigger RLUIPA's strict scrutiny requirement, or applies a more limited version of the substantial burden analysis.",
-          "circuits": [
-            {
-              "key": "ca6",
-              "name": "Sixth Circuit",
-              "shortName": "6th",
-              "caseName": "Grand v. City of University Heights (cert context, citing Sixth Circuit precedent)",
-              "year": 2025,
-              "citation": "SCOTUS No. 25-965",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-965.html"
-            }
-          ]
-        }
-      ],
-      "status": "open",
-      "relatedScotusSlug": "25-965-grand-v-city-of-university-heights",
-      "relatedScotusTitle": "Grand v. City of University Heights",
-      "lastUpdated": "2026-12-12"
-    },
-    {
-      "id": "dol-administrative-adjudication-h2a-damages",
-      "legalQuestion": "Whether the Constitution's Article III permits the Department of Labor to conduct its own internal hearings to order employers to pay money damages for violations of H-2A agricultural guest worker program requirements, rather than requiring those cases to go before a federal court.",
-      "description": "Circuits disagree on whether the Department of Labor's use of administrative adjudication to impose monetary penalties on employers for H-2A program violations comports with Article III's requirements for judicial determination of private rights. This raises fundamental questions about the scope of agency adjudicative authority.",
-      "area": "Administrative Law/Constitutional Law",
-      "positions": [
-        {
-          "label": "Administrative adjudication is permissible",
-          "summary": "Holds that the Department of Labor may constitutionally adjudicate H-2A violations and order monetary relief through its own administrative proceedings under the public rights doctrine.",
+          "label": "Bans are unconstitutional",
+          "summary": "Holds that semiautomatic firearms in common use for lawful purposes are protected arms under the Second Amendment, and bans on them lack sufficient historical analogues to survive Bruen's test.",
           "circuits": [
             {
               "key": "ca4",
               "name": "Fourth Circuit",
               "shortName": "4th",
-              "caseName": "Department of Labor v. Sun Valley Orchards (cert context)",
-              "year": 2025,
-              "citation": "SCOTUS No. 25-966",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-966.html"
-            }
-          ]
-        },
-        {
-          "label": "Article III court required",
-          "summary": "Holds that ordering employers to pay money damages for H-2A violations involves private rights that require adjudication before an Article III court.",
-          "circuits": [
-            {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "Sun Valley Orchards v. Department of Labor",
+              "caseName": "Bianchi v. Brown",
               "year": 2024,
-              "citation": "SCOTUS No. 25-966",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-966.html"
+              "citation": "en banc",
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
-      "relatedScotusSlug": "25-966-department-of-labor-v-sun-valley-orchards",
-      "relatedScotusTitle": "Department of Labor v. Sun Valley Orchards",
-      "lastUpdated": "2026-12-12"
+      "status": "scotus_pending",
+      "relatedScotusSlug": "25-238-viramontes-v-cook-county",
+      "relatedScotusTitle": "Viramontes v. Cook County",
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "conversion-therapy-bans-first-amendment",
-      "legalQuestion": "Whether state laws restricting licensed therapists from providing conversion therapy to minors regulate professional conduct or protected speech under the First Amendment.",
-      "description": "Circuits disagree on whether state bans on conversion therapy for minors regulate conduct (subject to rational basis review) or speech (subject to heightened First Amendment scrutiny). This split affects the constitutionality of laws enacted in numerous states restricting this practice.",
+      "legalQuestion": "Whether state laws restricting licensed therapists from providing conversion therapy to minors regulate protected speech under the First Amendment or regulate professional conduct.",
+      "description": "Circuits disagree on whether conversion therapy bans constitute regulation of speech (subject to heightened First Amendment scrutiny) or regulation of professional conduct (subject to rational basis review). The characterization determines whether such bans survive constitutional challenge.",
       "area": "First Amendment",
       "positions": [
         {
-          "label": "Conduct regulation — upheld",
-          "summary": "Holds that conversion therapy bans regulate professional conduct, not protected speech, and survive rational basis review as legitimate exercises of state authority to regulate licensed health professionals.",
+          "label": "Bans regulate conduct, constitutional",
+          "summary": "Holds that conversion therapy bans regulate professional conduct, not protected speech, and thus survive First Amendment challenge under rational basis review.",
           "circuits": [
             {
               "key": "ca9",
@@ -801,7 +717,7 @@
               "caseName": "Pickup v. Brown",
               "year": 2014,
               "citation": "740 F.3d 1208",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             },
             {
               "key": "ca3",
@@ -810,13 +726,13 @@
               "caseName": "King v. Governor of New Jersey",
               "year": 2014,
               "citation": "767 F.3d 216",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             }
           ]
         },
         {
-          "label": "Speech regulation — heightened scrutiny required",
-          "summary": "Holds that conversion therapy bans target protected speech because talk therapy is inherently communicative, requiring heightened First Amendment scrutiny that such bans may not survive.",
+          "label": "Bans regulate speech, subject to heightened scrutiny",
+          "summary": "Holds that conversion therapy bans regulate the content of speech between therapist and client, triggering heightened First Amendment scrutiny that such bans may not survive.",
           "circuits": [
             {
               "key": "ca11",
@@ -825,15 +741,183 @@
               "caseName": "Otto v. City of Boca Raton",
               "year": 2020,
               "citation": "981 F.3d 854",
-              "url": "https://www.courtlistener.com/opinion/"
+              "url": ""
             }
           ]
         }
       ],
-      "status": "open",
+      "status": "scotus_pending",
       "relatedScotusSlug": "25-840-international-partners-for-ethical-care-inc-v-ferguson",
       "relatedScotusTitle": "International Partners for Ethical Care, Inc. v. Ferguson",
-      "lastUpdated": "2026-12-12"
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "religious-exclusion-public-funding-free-exercise",
+      "legalQuestion": "Whether the Free Exercise and Equal Protection Clauses permit a state to exclude religious childcare providers from a publicly funded childcare assistance program solely because of their religious character or practices.",
+      "description": "Following Trinity Lutheran and Espinoza, circuits disagree on the extent to which states can exclude religious organizations from generally available public benefits programs. The issue centers on whether excluding religious childcare providers from state subsidy programs constitutes impermissible religious discrimination.",
+      "area": "First Amendment / Free Exercise",
+      "positions": [
+        {
+          "label": "Exclusion violates Free Exercise Clause",
+          "summary": "Holds that excluding religious providers from public benefits programs solely because of their religious character constitutes discrimination prohibited by the Free Exercise Clause under Trinity Lutheran and Espinoza.",
+          "circuits": [
+            {
+              "key": "ca10",
+              "name": "Tenth Circuit",
+              "shortName": "10th",
+              "caseName": "St. Mary Catholic Parish v. Roy (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "label": "Exclusion is permissible",
+          "summary": "Holds that states retain discretion to limit public funding programs to secular providers to avoid Establishment Clause concerns, particularly when the program involves use-based rather than status-based distinctions.",
+          "circuits": [
+            {
+              "key": "ca1",
+              "name": "First Circuit",
+              "shortName": "1st",
+              "caseName": "Cited in St. Mary petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "status": "scotus_pending",
+      "relatedScotusSlug": "25-581-st-mary-catholic-parish-v-roy",
+      "relatedScotusTitle": "St. Mary Catholic Parish v. Roy",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "rluipa-strict-scrutiny-neutral-zoning-laws",
+      "legalQuestion": "Whether the Religious Land Use and Institutionalized Persons Act (RLUIPA) requires courts to apply strict scrutiny when a facially neutral zoning law imposes a substantial burden on religious exercise.",
+      "description": "Circuits disagree on whether RLUIPA's substantial burden provision requires strict scrutiny for neutral, generally applicable zoning laws that burden religious exercise, or whether the Free Exercise Clause framework from Employment Division v. Smith limits RLUIPA's reach. The resolution affects religious institutions' ability to challenge land-use regulations.",
+      "area": "Religious Liberty / Land Use",
+      "positions": [
+        {
+          "label": "RLUIPA requires strict scrutiny even for neutral laws",
+          "summary": "Holds that RLUIPA independently mandates strict scrutiny whenever a zoning regulation substantially burdens religious exercise, regardless of whether the law is neutral and generally applicable.",
+          "circuits": [
+            {
+              "key": "ca6",
+              "name": "Sixth Circuit",
+              "shortName": "6th",
+              "caseName": "Grand v. City of University Heights (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "label": "RLUIPA does not override Smith for neutral laws",
+          "summary": "Holds that neutral, generally applicable zoning laws that incidentally burden religious exercise need not satisfy strict scrutiny under RLUIPA, consistent with Smith's framework.",
+          "circuits": [
+            {
+              "key": "ca7",
+              "name": "Seventh Circuit",
+              "shortName": "7th",
+              "caseName": "Cited in Grand petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "status": "scotus_pending",
+      "relatedScotusSlug": "25-965-grand-v-city-of-university-heights",
+      "relatedScotusTitle": "Grand v. City of University Heights",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "excessive-fines-clause-proportionality-standard",
+      "legalQuestion": "Whether the Eighth Amendment's Excessive Fines Clause limits the size of civil or criminal fines imposed by the government, and what standard courts must use to determine whether a fine is unconstitutionally excessive.",
+      "description": "Circuits apply divergent standards when evaluating whether government-imposed fines violate the Excessive Fines Clause. Some circuits apply a gross disproportionality test, while others use different multi-factor analyses, leading to inconsistent outcomes in cases involving significant financial penalties.",
+      "area": "Constitutional Law / Eighth Amendment",
+      "positions": [
+        {
+          "label": "Gross disproportionality test",
+          "summary": "Holds that a fine violates the Excessive Fines Clause only if it is grossly disproportional to the gravity of the offense, applying a highly deferential standard.",
+          "circuits": [
+            {
+              "key": "ca9",
+              "name": "Ninth Circuit",
+              "shortName": "9th",
+              "caseName": "Jouppi v. Alaska (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "label": "More searching proportionality review",
+          "summary": "Holds that courts should apply a more rigorous proportionality analysis considering multiple factors beyond just the gravity of the offense, including the defendant's ability to pay and the relationship to actual harm.",
+          "circuits": [
+            {
+              "key": "ca2",
+              "name": "Second Circuit",
+              "shortName": "2nd",
+              "caseName": "Cited in Jouppi petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "status": "scotus_pending",
+      "relatedScotusSlug": "25-246-jouppi-v-alaska",
+      "relatedScotusTitle": "Jouppi v. Alaska",
+      "lastUpdated": "2026-12-13"
+    },
+    {
+      "id": "dol-administrative-adjudication-h2a-seventh-amendment",
+      "legalQuestion": "Whether the Constitution permits the Department of Labor to conduct administrative hearings to order employers to pay money damages for violations of H-2A agricultural guest worker program requirements, rather than requiring those cases to go before a federal court.",
+      "description": "Circuits disagree on whether agency adjudication of monetary claims against employers in the H-2A guest worker context violates Article III and the Seventh Amendment right to a jury trial. This implicates the broader question of the constitutional limits on administrative adjudication of private rights after the Supreme Court's public rights doctrine cases.",
+      "area": "Administrative Law / Constitutional Law",
+      "positions": [
+        {
+          "label": "Administrative adjudication is constitutional",
+          "summary": "Holds that the Department of Labor may constitutionally adjudicate H-2A violations and order money damages through administrative proceedings under the public rights doctrine.",
+          "circuits": [
+            {
+              "key": "ca4",
+              "name": "Fourth Circuit",
+              "shortName": "4th",
+              "caseName": "Cited in Sun Valley Orchards petition",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "label": "Administrative adjudication is unconstitutional",
+          "summary": "Holds that ordering employers to pay money damages for H-2A violations involves private rights that require Article III adjudication and jury trial protections.",
+          "circuits": [
+            {
+              "key": "ca3",
+              "name": "Third Circuit",
+              "shortName": "3rd",
+              "caseName": "Department of Labor v. Sun Valley Orchards (below)",
+              "year": 2025,
+              "citation": "cert. pending",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "status": "scotus_pending",
+      "relatedScotusSlug": "25-966-department-of-labor-v-sun-valley-orchards",
+      "relatedScotusTitle": "Department of Labor v. Sun Valley Orchards",
+      "lastUpdated": "2026-12-13"
     },
     {
       "id": "jules-discrimination-hospitality-standards",
@@ -918,28 +1002,6 @@
       "relatedScotusSlug": "25-459-salazar-v-paramount-global",
       "relatedScotusTitle": "Salazar v. Paramount Global",
       "lastUpdated": "2026-12-08"
-    },
-    {
-      "id": "free-exercise-exclusion-religious-childcare-public-funding",
-      "legalQuestion": "Whether the Free Exercise and Equal Protection Clauses permit a state to exclude religious childcare providers from a publicly funded childcare assistance program solely because of their religious character.",
-      "description": "Following Trinity Lutheran and Espinoza, circuits have grappled with whether states may exclude religious organizations from generally available public benefit programs when those organizations incorporate religious practices into their services. This affects religious childcare providers' access to public subsidies nationwide.",
-      "area": "Religious Liberty",
-      "positions": [
-        {
-          "label": "Exclusion violates Free Exercise Clause",
-          "summary": "Holds that excluding religious providers from generally available public benefit programs based on their religious identity or practices violates the Free Exercise Clause under Trinity Lutheran and Espinoza.",
-          "circuits": []
-        },
-        {
-          "label": "Exclusion is permissible",
-          "summary": "Holds that states may exclude religious providers from public funding programs when the funding would directly support religious activities, distinguishing status-based from use-based exclusions.",
-          "circuits": []
-        }
-      ],
-      "status": "scotus_pending",
-      "relatedScotusSlug": "25-581-st-mary-catholic-parish-v-roy",
-      "relatedScotusTitle": "St. Mary Catholic Parish v. Roy",
-      "lastUpdated": "2026-12-04"
     },
     {
       "id": "rluipa-individual-capacity-damages",
