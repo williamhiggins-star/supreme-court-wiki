@@ -1,39 +1,39 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "splits": [
     {
       "id": "actuarial-assumptions-timing-withdrawal-liability",
       "legalQuestion": "Whether a multiemployer pension plan actuary may select actuarial assumptions for calculating withdrawal liability after the statutory measurement date (the end of the prior plan year), or whether all such assumptions must be fixed by that date.",
-      "description": "Circuits disagreed on whether ERISA and MPPAA require actuarial assumptions for withdrawal liability to be locked in by the end of the prior plan year or whether actuaries may select assumptions after that date. This affects billions of dollars in potential obligations for thousands of employers in multiemployer pension plans.",
+      "description": "Circuits disagreed on the timing constraints for actuarial assumptions used to calculate employer withdrawal liability under ERISA's multiemployer pension plan provisions. The resolution affects billions of dollars in potential obligations for thousands of employers participating in multiemployer pension plans.",
       "area": "ERISA / Pension Law",
       "positions": [
         {
+          "label": "Assumptions may be selected after measurement date",
+          "summary": "Holds that the actuary may select actuarial assumptions after the end of the prior plan year, as the statute does not require all assumptions to be locked in by that date.",
+          "circuits": [
+            {
+              "key": "ca7",
+              "name": "Seventh Circuit",
+              "shortName": "7th",
+              "caseName": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
+            }
+          ]
+        },
+        {
           "label": "Assumptions must be fixed by measurement date",
-          "summary": "Holds that all actuarial assumptions must be established by the statutory measurement date (end of the prior plan year), providing employers greater predictability.",
+          "summary": "Holds that all actuarial assumptions must be established by the statutory measurement date (end of the prior plan year), providing employers with greater predictability about potential liability.",
           "circuits": [
             {
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
               "caseName": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
-              "year": 2024,
-              "citation": "cert granted",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/23-1209.html"
-            }
-          ]
-        },
-        {
-          "label": "Assumptions may be selected after measurement date",
-          "summary": "Holds that actuaries may select assumptions after the statutory measurement date, allowing use of more current data in calculating withdrawal liability.",
-          "circuits": [
-            {
-              "key": "ca7",
-              "name": "Seventh Circuit",
-              "shortName": "7th",
-              "caseName": "Trustees of IAM National Pension Fund v. M & K Employee Solutions",
               "year": 2023,
-              "citation": "78 F.4th 327",
-              "url": "https://www.courtlistener.com/opinion/9419000/trustees-of-iam-national-pension-fund-v-m-k-employee-solutions/"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -41,50 +41,50 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "23-1209-m-k-employee-solutions-v-trustees-of-the-iam-national-pension-fund",
       "relatedScotusTitle": "M & K Employee Solutions v. Trustees of the IAM National Pension Fund",
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
-      "id": "supervised-release-fugitive-tolling",
-      "legalQuestion": "Whether the term of supervised release is tolled (paused) when a supervisee absconds from supervision, thereby extending the period during which a court may find a violation of supervised release conditions.",
-      "description": "Circuits split on whether federal courts may apply a judicially-created 'fugitive tolling' doctrine to supervised release terms. Some circuits hold that absconding tolls the supervised release period, while others hold that supervised release runs continuously absent explicit statutory authorization to pause it. This affects thousands of individuals who abscond from supervision each year.",
+      "id": "fugitive-tolling-supervised-release",
+      "legalQuestion": "Whether the term of supervised release is tolled (paused) when a supervisee absconds from supervision, thereby extending the period during which the person can be found to have violated the conditions of supervised release.",
+      "description": "Circuits split on whether federal courts may apply a judicially-created 'fugitive tolling' doctrine to supervised release, effectively extending court-ordered conditions beyond the judgment's specified time when a person absconds. The outcome affects revocation proceedings for thousands of individuals who abscond from supervised release each year.",
       "area": "Criminal Law",
       "positions": [
         {
           "label": "Tolling applies",
-          "summary": "Holds that supervised release is tolled during the period a supervisee absconds, extending the court's authority to revoke supervised release beyond the original term.",
+          "summary": "Holds that the supervised release term is tolled during the period a supervisee absconds, allowing courts to exercise jurisdiction over violations discovered after the original term would have expired.",
           "circuits": [
             {
               "key": "ca2",
               "name": "Second Circuit",
               "shortName": "2nd",
-              "caseName": "United States v. Murguia-Oliveros",
-              "year": 2002,
-              "citation": "311 F.3d 545",
-              "url": "https://www.courtlistener.com/opinion/774555/united-states-v-murguia-oliveros/"
+              "caseName": "Rico v. United States (circuit below)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "United States v. Barner",
-              "year": 2009,
-              "citation": "572 F.3d 300",
-              "url": "https://www.courtlistener.com/opinion/1368938/united-states-v-barner/"
+              "caseName": "Rico v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         },
         {
           "label": "Tolling does not apply",
-          "summary": "Holds that supervised release is not tolled when a supervisee absconds because the statute does not authorize judicial extension of the supervised release term.",
+          "summary": "Holds that there is no statutory basis for tolling supervised release when a supervisee absconds, and courts lack authority to create common-law doctrines extending punishment without explicit statutory authorization.",
           "circuits": [
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
-              "caseName": "United States v. Rico",
+              "caseName": "Rico v. United States (cited circuit)",
               "year": 2024,
-              "citation": "120 F.4th 1137",
-              "url": "https://www.courtlistener.com/opinion/10200000/united-states-v-rico/"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -92,104 +92,104 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-1056-rico-v-united-states",
       "relatedScotusTitle": "Rico v. United States",
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
-      "id": "section-2244b1-bar-federal-prisoners",
-      "legalQuestion": "Whether Section 2244(b)(1)'s bar on relitigating previously raised claims in habeas proceedings applies to federal prisoners filing motions under 28 U.S.C. § 2255.",
-      "description": "Circuits are split 6-to-3 on whether the gatekeeping provision of § 2244(b)(1), which categorically bars claims previously presented in a prior habeas application, applies to federal prisoners' successive § 2255 motions. If it applies, federal prisoners face an additional barrier beyond § 2255(h)'s requirements of newly discovered evidence or a new constitutional rule.",
+      "id": "section-2244b1-bar-federal-prisoners-2255",
+      "legalQuestion": "Whether Section 2244(b)(1)'s bar on relitigating previously raised claims in habeas proceedings applies to federal prisoners filing motions under Section 2255.",
+      "description": "Circuits are split 6-to-3 on whether federal prisoners face the categorical bar of § 2244(b)(1) — which prevents raising any previously presented claim — when bringing successive collateral attacks under § 2255. If it applies, federal prisoners face stricter gatekeeping than Congress may have intended.",
       "area": "Criminal Law / Habeas Corpus",
       "positions": [
         {
           "label": "Section 2244(b)(1) applies to § 2255 motions",
-          "summary": "Holds that § 2244(b)(1)'s bar on previously raised claims applies to federal prisoners filing successive § 2255 motions, categorically barring any claim previously presented.",
+          "summary": "Holds that the § 2244(b)(1) bar on previously raised claims applies to federal prisoners' successive § 2255 motions, categorically preventing relitigation of claims already presented.",
           "circuits": [
             {
               "key": "ca1",
               "name": "First Circuit",
               "shortName": "1st",
-              "caseName": "Trenkler v. United States",
-              "year": 2008,
-              "citation": "536 F.3d 85",
-              "url": "https://www.courtlistener.com/opinion/193645/trenkler-v-united-states/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca2",
               "name": "Second Circuit",
               "shortName": "2nd",
-              "caseName": "Jiminian v. Nash",
-              "year": 2001,
-              "citation": "245 F.3d 144",
-              "url": "https://www.courtlistener.com/opinion/770254/jiminian-v-nash/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
-              "key": "ca5",
-              "name": "Fifth Circuit",
-              "shortName": "5th",
-              "caseName": "In re Bradford",
-              "year": 2011,
-              "citation": "660 F.3d 226",
-              "url": "https://www.courtlistener.com/opinion/221186/in-re-bradford/"
+              "key": "ca4",
+              "name": "Fourth Circuit",
+              "shortName": "4th",
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca7",
               "name": "Seventh Circuit",
               "shortName": "7th",
-              "caseName": "Vitrano v. United States",
-              "year": 2011,
-              "citation": "643 F.3d 229",
-              "url": "https://www.courtlistener.com/opinion/221050/vitrano-v-united-states/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca10",
               "name": "Tenth Circuit",
               "shortName": "10th",
-              "caseName": "In re Dall",
-              "year": 2021,
-              "citation": "993 F.3d 1216",
-              "url": "https://www.courtlistener.com/opinion/4740893/in-re-dall/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca11",
               "name": "Eleventh Circuit",
               "shortName": "11th",
-              "caseName": "Bowe v. United States",
+              "caseName": "Bowe v. United States (cited circuit)",
               "year": 2024,
-              "citation": "cert granted",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-5438.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         },
         {
           "label": "Section 2244(b)(1) does not apply to § 2255 motions",
-          "summary": "Holds that § 2244(b)(1) does not apply to federal prisoners' § 2255 motions, so they need only satisfy § 2255(h)'s own gatekeeping requirements for successive motions.",
+          "summary": "Holds that § 2244(b)(1) does not apply to federal prisoners' § 2255 motions, so they need only satisfy § 2255(h)'s requirements of showing newly discovered evidence or a new rule of constitutional law.",
           "circuits": [
             {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "United States v. Santarelli",
-              "year": 2019,
-              "citation": "929 F.3d 95",
-              "url": "https://www.courtlistener.com/opinion/4620261/united-states-v-santarelli/"
+              "key": "ca5",
+              "name": "Fifth Circuit",
+              "shortName": "5th",
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "In re Embry",
-              "year": 2016,
-              "citation": "831 F.3d 377",
-              "url": "https://www.courtlistener.com/opinion/3539262/in-re-embry/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             },
             {
               "key": "ca9",
               "name": "Ninth Circuit",
               "shortName": "9th",
-              "caseName": "United States v. Buenrostro",
-              "year": 2011,
-              "citation": "638 F.3d 720",
-              "url": "https://www.courtlistener.com/opinion/218714/united-states-v-buenrostro/"
+              "caseName": "Bowe v. United States (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -197,41 +197,32 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-5438-bowe-v-united-states",
       "relatedScotusTitle": "Bowe v. United States",
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
-      "id": "candidate-standing-election-law-challenge",
+      "id": "candidate-standing-election-law-challenges",
       "legalQuestion": "Whether a candidate for federal office has Article III standing to challenge a state law that allows the counting of mail-in ballots received after Election Day.",
-      "description": "Circuits disagree on whether candidates have standing to bring pre-election challenges to ballot-counting rules. Some circuits apply a competitive-standing doctrine that grants candidates standing when election rules may dilute their votes, while others require a more concrete showing of injury. The resolution affects the ability to challenge mail-in voting procedures and other election administration practices.",
+      "description": "Circuits disagree on when and whether candidates have standing to bring pre-election challenges to voting procedures. The split affects whether election administration rules can be challenged before they take effect or only after an election, with significant implications for mail-in voting and ballot counting deadlines.",
       "area": "Election Law / Standing",
       "positions": [
         {
-          "label": "Candidates have standing",
-          "summary": "Holds that candidates have Article III standing to challenge election rules that may affect the competitive landscape, including ballot-counting deadlines, under a competitive-injury theory.",
+          "label": "Candidate has standing",
+          "summary": "Holds that a candidate suffers a cognizable injury from election rules that may dilute lawful votes or affect election outcomes, granting standing to bring pre-election challenges.",
           "circuits": [
             {
-              "key": "ca5",
-              "name": "Fifth Circuit",
-              "shortName": "5th",
-              "caseName": "Hotze v. Burwell",
-              "year": 2015,
-              "citation": "784 F.3d 984",
-              "url": "https://www.courtlistener.com/opinion/2731247/hotze-v-burwell/"
-            },
-            {
-              "key": "ca11",
-              "name": "Eleventh Circuit",
-              "shortName": "11th",
-              "caseName": "Jacobson v. Florida Secretary of State",
-              "year": 2020,
-              "citation": "974 F.3d 1236",
-              "url": "https://www.courtlistener.com/opinion/4621989/jacobson-v-florida-secretary-of-state/"
+              "key": "ca6",
+              "name": "Sixth Circuit",
+              "shortName": "6th",
+              "caseName": "Bost v. Illinois State Board of Elections (cited circuit)",
+              "year": 2024,
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         },
         {
-          "label": "Candidates lack standing",
-          "summary": "Holds that candidates lack Article III standing to challenge election rules when they cannot demonstrate a concrete, particularized injury distinct from a generalized grievance about how elections are conducted.",
+          "label": "Candidate lacks standing",
+          "summary": "Holds that a candidate's generalized interest in fair election rules is insufficient to establish the concrete, particularized injury required for Article III standing.",
           "circuits": [
             {
               "key": "ca7",
@@ -239,8 +230,8 @@
               "shortName": "7th",
               "caseName": "Bost v. Illinois State Board of Elections",
               "year": 2024,
-              "citation": "cert granted",
-              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-568.html"
+              "citation": "cert. granted",
+              "url": ""
             }
           ]
         }
@@ -248,23 +239,23 @@
       "status": "scotus_resolved",
       "relatedScotusSlug": "24-568-bost-v-illinois-state-board-of-elections",
       "relatedScotusTitle": "Bost v. Illinois State Board of Elections",
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
-      "id": "fourth-amendment-retention-seized-property",
-      "legalQuestion": "Whether the Fourth Amendment protects against the unreasonable retention of property after a lawful seizure, or whether Fourth Amendment protections end once the government takes possession of the property.",
-      "description": "The D.C. Circuit held that the Fourth Amendment's protections continue after the government takes possession of property, parting ways with five other circuits. The First, Second, Sixth, Seventh, and Eleventh Circuits have held that the Fourth Amendment does not govern the retention of property after a lawful seizure. This affects individuals' ability to challenge prolonged government retention of seized property.",
+      "id": "fourth-amendment-post-seizure-retention-property",
+      "legalQuestion": "Whether the Fourth Amendment's protections extend to the government's post-seizure retention of lawfully seized property, or whether the Fourth Amendment is only implicated at the initial seizure.",
+      "description": "The D.C. Circuit parted ways with five other circuits on whether the Fourth Amendment constrains the government's continued retention of property after an initially lawful seizure. The majority of circuits hold that Fourth Amendment protections do not extend to post-seizure retention, while the D.C. Circuit held they do.",
       "area": "Fourth Amendment",
       "positions": [
         {
-          "label": "Fourth Amendment protects against unreasonable retention",
-          "summary": "Holds that the Fourth Amendment's protections do not cease once the government takes possession of property, and that prolonged retention can constitute an unreasonable seizure.",
+          "label": "Fourth Amendment applies to post-seizure retention",
+          "summary": "Holds that Fourth Amendment protections do not cease once the government takes possession of an individual's property, and continued retention must be independently reasonable.",
           "circuits": [
             {
               "key": "cadc",
               "name": "D.C. Circuit",
               "shortName": "D.C.",
-              "caseName": "Asinor v. DC",
+              "caseName": "Oyoma Asinor v. DC",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -272,14 +263,14 @@
           ]
         },
         {
-          "label": "Fourth Amendment does not govern post-seizure retention",
-          "summary": "Holds that the Fourth Amendment does not protect against the government's retention of property after a lawful seizure; once property is in government possession, the Fourth Amendment analysis is complete.",
+          "label": "Fourth Amendment does not apply to post-seizure retention",
+          "summary": "Holds that the Fourth Amendment is implicated only at the initial seizure, not during the government's subsequent retention of lawfully seized property.",
           "circuits": [
             {
               "key": "ca1",
               "name": "First Circuit",
               "shortName": "1st",
-              "caseName": "Cited in Asinor concurrence",
+              "caseName": "Asinor v. DC (cited circuit)",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -288,7 +279,7 @@
               "key": "ca2",
               "name": "Second Circuit",
               "shortName": "2nd",
-              "caseName": "Cited in Asinor concurrence",
+              "caseName": "Asinor v. DC (cited circuit)",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -297,7 +288,7 @@
               "key": "ca6",
               "name": "Sixth Circuit",
               "shortName": "6th",
-              "caseName": "Cited in Asinor concurrence",
+              "caseName": "Asinor v. DC (cited circuit)",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -306,7 +297,7 @@
               "key": "ca7",
               "name": "Seventh Circuit",
               "shortName": "7th",
-              "caseName": "Cited in Asinor concurrence",
+              "caseName": "Asinor v. DC (cited circuit)",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -315,7 +306,7 @@
               "key": "ca11",
               "name": "Eleventh Circuit",
               "shortName": "11th",
-              "caseName": "Cited in Asinor concurrence",
+              "caseName": "Asinor v. DC (cited circuit)",
               "year": 2024,
               "citation": "111 F.4th 1249",
               "url": "https://www.courtlistener.com/opinion/10035725/oyoma-asinor-v-dc/"
@@ -326,23 +317,23 @@
       "status": "open",
       "relatedScotusSlug": null,
       "relatedScotusTitle": null,
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
-      "id": "first-step-act-habeas-jurisdiction",
-      "legalQuestion": "Whether a federal prisoner's claim that the Bureau of Prisons violated the First Step Act by denying expedited transfer to prerelease custody may be brought as a habeas corpus petition under 28 U.S.C. § 2241.",
-      "description": "Circuits are in unresolved conflict over whether district courts have habeas jurisdiction under § 2241 to review BOP decisions denying transfer to prerelease custody based on First Step Act time credits. Some circuits allow habeas review while others hold that such claims are not cognizable under § 2241. This affects thousands of federal prisoners seeking to use earned time credits for earlier release.",
+      "id": "first-step-act-habeas-jurisdiction-bop-decisions",
+      "legalQuestion": "Whether a federal district court has habeas corpus jurisdiction under 28 U.S.C. § 2241 to review a Bureau of Prisons decision denying a federal prisoner's request for expedited transfer to prerelease custody based on First Step Act time credits.",
+      "description": "Circuits are in unresolved conflict over whether federal prisoners may use habeas petitions to challenge BOP decisions regarding earned time credits and prerelease custody transfers under the First Step Act of 2018. Some circuits permit habeas review while others hold the claims must be pursued through other means.",
       "area": "Criminal Law / Habeas Corpus",
       "positions": [
         {
           "label": "Habeas jurisdiction exists",
-          "summary": "Holds that federal prisoners may challenge BOP denials of First Step Act credit transfers through habeas corpus petitions under § 2241, as such claims challenge the execution of a sentence.",
+          "summary": "Holds that § 2241 habeas petitions are an appropriate vehicle for federal prisoners to challenge BOP decisions denying transfer to prerelease custody based on First Step Act time credits.",
           "circuits": [
             {
-              "key": "ca3",
-              "name": "Third Circuit",
-              "shortName": "3rd",
-              "caseName": "Referenced in Fortner v. Eischen",
+              "key": "ca8",
+              "name": "Eighth Circuit",
+              "shortName": "8th",
+              "caseName": "Anthony Fortner v. B. Eischen, Warden",
               "year": 2026,
               "citation": "170 F.4th 655",
               "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
@@ -351,13 +342,13 @@
         },
         {
           "label": "Habeas jurisdiction does not exist",
-          "summary": "Holds that federal prisoners may not use § 2241 habeas petitions to challenge BOP decisions regarding First Step Act earned time credits and prerelease custody transfers.",
+          "summary": "Holds that challenges to BOP prerelease custody decisions under the First Step Act are not cognizable in habeas and must be pursued through other avenues such as the APA.",
           "circuits": [
             {
-              "key": "ca8",
-              "name": "Eighth Circuit",
-              "shortName": "8th",
-              "caseName": "Fortner v. Eischen",
+              "key": "ca6",
+              "name": "Sixth Circuit",
+              "shortName": "6th",
+              "caseName": "Fortner v. Eischen (cited circuit)",
               "year": 2026,
               "citation": "170 F.4th 655",
               "url": "https://www.courtlistener.com/opinion/10808452/anthony-fortner-v-b-eischen-warden/"
@@ -368,7 +359,7 @@
       "status": "open",
       "relatedScotusSlug": "25-5930-maxwell-v-dinis",
       "relatedScotusTitle": "Maxwell v. Dinis",
-      "lastUpdated": "2026-12-16"
+      "lastUpdated": "2026-12-17"
     },
     {
       "id": "hospitality-discrimination-standards",
