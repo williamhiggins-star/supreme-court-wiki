@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "impacts": [
     {
       "id": "arbutus-biopharma-v-moderna",
@@ -9,15 +9,15 @@
       "courtKey": "cafc",
       "date": "2026-12-29",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether 28 U.S.C. § 1498(a) bars a patent infringement suit against a government contractor in district court when the contractor's manufacture and sale of a COVID-19 vaccine was pursuant to government procurement contracts, requiring the patent holder to instead sue in the Court of Federal Claims.",
-      "description": "The Federal Circuit reversed the district court and held that § 1498(a) applies to bar Arbutus's patent infringement claims against Moderna in district court because Moderna's COVID-19 vaccine was manufactured and sold pursuant to government contracts, making the work 'for the Government.' This redirects Arbutus's remedy exclusively to the Court of Federal Claims against the United States, shielding Moderna from direct liability.",
-      "positiveImplications": "Government contractors gain significant protection from direct patent infringement suits when their products are manufactured pursuant to government procurement contracts, as § 1498(a) channels such claims to the Court of Federal Claims against the government rather than the contractor.",
-      "negativeImplications": "Patent holders face a more limited and potentially less lucrative remedy when their patents are infringed by products made under government contracts, as they must sue the government in the Court of Federal Claims rather than the infringing company directly.",
+      "legalQuestion": "Whether 28 U.S.C. § 1498(a) bars a patent infringement suit against a government contractor in district court when the contractor's manufacture and sale of a COVID-19 vaccine was pursuant to government procurement contracts, requiring the patent holder to instead sue the government in the Court of Federal Claims.",
+      "description": "The Federal Circuit reversed the district court and held that § 1498(a) applies to Moderna's manufacture and sale of its COVID-19 vaccine under BARDA and Army contracts, barring Arbutus's patent infringement claims in district court. This redirects Arbutus's remedy to a suit against the United States in the Court of Federal Claims, significantly affecting the scope of patent enforcement against government contractors.",
+      "positiveImplications": "Government contractors manufacturing products under federal procurement contracts gain significant protection from direct patent infringement suits, as patent holders must instead pursue claims against the government in the Court of Federal Claims.",
+      "negativeImplications": "Patent holders face a more limited and potentially less lucrative remedy when their patented technology is used by government contractors, as they cannot sue the contractor directly and must instead seek compensation from the government under § 1498(a).",
       "url": "https://www.courtlistener.com/opinion/11457010/arbutus-biopharma-corporation-v-moderna-inc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
-      "id": "vlsi-v-opensky-intel",
+      "id": "vlsi-v-opensky-industries",
       "caseName": "VLSI Technology LLC v. OpenSky Industries, LLC",
       "docketNumber": "No. 23-2158",
       "court": "Federal Circuit",
@@ -25,26 +25,26 @@
       "date": "2026-12-03",
       "area": "Intellectual Property",
       "legalQuestion": "Whether the PTO Director erred in declining to terminate IPR proceedings as a sanction for petitioners' extortive and abusive conduct, and whether the Board's final written decisions finding the challenged patent claims unpatentable as obvious were correct.",
-      "description": "The Federal Circuit affirmed the Board's findings that VLSI's patents (which had supported a $2+ billion jury verdict against Intel) were unpatentable as obvious, while also affirming the Director's discretion to impose lesser sanctions rather than terminating IPR proceedings despite petitioners' misconduct. The court held it lacked jurisdiction to review certain Director decisions under the § 314(d) appeal bar.",
-      "positiveImplications": "Companies facing large patent infringement verdicts can benefit from third-party IPR petitions that challenge patent validity, even when those petitions involve questionable conduct, as the PTO retains discretion over sanctions and the merits determination proceeds independently.",
-      "negativeImplications": "Patent holders face the risk that third parties with potentially abusive motives can file IPR petitions copying prior unsuccessful petitions, and the PTO may decline to terminate such proceedings even when misconduct is found, potentially invalidating patents that supported substantial jury verdicts.",
+      "description": "The Federal Circuit affirmed the Board's findings that VLSI's patent claims (which had previously supported a $2+ billion jury verdict against Intel) were unpatentable as obvious, while also affirming the Director's decision not to terminate the IPR proceedings despite sanctionable misconduct by petitioners OpenSky and PQA. The court held it lacked jurisdiction over certain challenges to institution decisions under § 314(d).",
+      "positiveImplications": "Companies facing large patent infringement verdicts can benefit from IPR proceedings even when initiated by third parties with questionable motives, as the substantive merits of patentability are evaluated independently of petitioner misconduct.",
+      "negativeImplications": "Patent holders face the risk that IPR proceedings initiated by bad-faith actors may still result in invalidation of their patents, as the Director's available sanctions do not necessarily include termination of the IPR even when petitioner misconduct is found.",
       "url": "https://www.courtlistener.com/opinion/11216026/vlsi-technology-llc-v-opensky-industries-llc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
-      "id": "taylor-made-v-costco",
+      "id": "taylor-made-golf-v-costco",
       "caseName": "Taylor Made Golf Company, Inc. v. Costco Wholesale Corporation",
       "docketNumber": "No. 25-1510",
       "court": "Federal Circuit",
       "courtKey": "cafc",
       "date": "2026-12-01",
       "area": "Arbitration",
-      "legalQuestion": "Whether arbitration provisions in expired vendor agreements containing delegation clauses that incorporate AAA Commercial Arbitration Rules require the question of arbitrability to be decided by an arbitrator rather than a court, even when the patent infringement claims at issue arose after the agreements were no longer active.",
-      "description": "The Federal Circuit vacated the district court's denial of Costco's motion to compel arbitration, holding that the agreements' incorporation of AAA Commercial Arbitration Rules constituted a delegation clause committing the question of arbitrability to an arbitrator. The court remanded for resolution of whether the parties had abandoned the agreements, which the district court had not yet addressed.",
-      "positiveImplications": "Companies with prior arbitration agreements incorporating AAA rules can potentially compel arbitration of disputes arising even after the direct commercial relationship has changed, as delegation clauses are broadly enforced to send threshold arbitrability questions to the arbitrator.",
-      "negativeImplications": "Companies bringing patent infringement or other claims may be forced into arbitration based on older vendor agreements they believed were no longer operative, creating uncertainty about forum selection when prior commercial relationships existed.",
+      "legalQuestion": "Whether arbitration provisions in expired vendor agreements containing delegation clauses that incorporate AAA Commercial Arbitration Rules commit the question of arbitrability to an arbitrator, and whether the district court erred in deciding the scope of the arbitration clauses rather than compelling arbitration.",
+      "description": "The Federal Circuit vacated the district court's denial of Costco's motion to compel arbitration of Taylor Made's patent infringement and Lanham Act claims, holding that the agreements' incorporation of AAA Commercial Arbitration Rules constituted a delegation clause committing questions of arbitrability to an arbitrator. The court remanded for the district court to address whether the parties had abandoned the agreements.",
+      "positiveImplications": "Companies with vendor agreements incorporating AAA Commercial Arbitration Rules benefit from a strong presumption that arbitrability disputes—including whether new claims fall within the scope of older agreements—must be decided by an arbitrator rather than a court.",
+      "negativeImplications": "Patent holders and plaintiffs may find it more difficult to litigate infringement claims in court when any prior commercial agreement with the defendant contained broad arbitration provisions with delegation clauses, even if the agreements appear to have expired or the relationship has changed.",
       "url": "https://www.courtlistener.com/opinion/11180900/taylor-made-golf-company-inc-v-costco-wholesale-corporation/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "kove-io-v-amazon-web-services",
@@ -54,12 +54,12 @@
       "courtKey": "cafc",
       "date": "2026-12-17",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether data storage patent claims directed to network architecture for storing and retrieving information are directed to an abstract idea at step one of the Alice patent eligibility analysis under 35 U.S.C. § 101, and whether the district court's damages award was supported by sufficient evidence.",
-      "description": "The Federal Circuit reversed the district court's step-one Alice eligibility determination, finding that the asserted data storage claims are directed to an abstract idea, and remanded for step-two analysis. The court also vacated the damages award against AWS and ordered a new trial on damages, while affirming certain claim construction rulings.",
-      "positiveImplications": "Technology companies defending against data storage and network architecture patent claims benefit from the Federal Circuit's willingness to find such claims directed to abstract ideas at Alice step one, potentially narrowing the scope of enforceable software-related patents.",
-      "negativeImplications": "Patent holders asserting data management and storage patents face heightened eligibility scrutiny, and damages awards may be overturned if evidentiary foundations are insufficient, increasing litigation costs and uncertainty.",
+      "legalQuestion": "Whether data storage patent claims directed to a network architecture for distributed data management are directed to abstract ideas under step one of the Alice patent eligibility framework, and whether the district court's damages award was supported by sufficient evidence.",
+      "description": "The Federal Circuit reversed the district court's step-one Alice eligibility finding for Kove's data storage patents asserted against AWS, holding the claims are directed to abstract ideas, and remanded for step-two analysis. The court also vacated the damages award and ordered a new trial on damages, while affirming certain claim construction rulings.",
+      "positiveImplications": "Technology companies accused of infringing broadly-claimed data storage and distributed computing patents gain a stronger basis to challenge eligibility under § 101, and the vacated damages ruling reinforces requirements for rigorous damages proof.",
+      "negativeImplications": "Patent holders asserting software and data management patents face heightened scrutiny at Alice step one, and this decision signals that claims directed to network architecture for data storage may be found abstract, requiring demonstration of an inventive concept at step two.",
       "url": "https://www.courtlistener.com/opinion/11448530/kove-io-inc-v-amazon-web-services-inc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "cocona-v-vf-outdoor",
@@ -69,12 +69,12 @@
       "courtKey": "cafc",
       "date": "2026-11-17",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether patent claims reciting a moisture vapor transmission rate (MVTR) range are indefinite under 35 U.S.C. § 112 when the specification identifies multiple testing methods that yield materially different results and fails to specify which method to use.",
-      "description": "The Federal Circuit affirmed that claims of the '287 patent directed to waterproof, breathable materials are invalid as indefinite because the MVTR limitation could be measured using different methods (upright vs. inverted cup methods) yielding significantly different results, and the patent failed to specify which method governs. This rendered the claim boundaries unclear to a person of ordinary skill in the art.",
-      "positiveImplications": "Companies accused of infringing patents with functional performance range limitations can challenge validity on indefiniteness grounds when the patent fails to specify among multiple testing methods that yield different results.",
-      "negativeImplications": "Patent holders with claims that rely on measurable performance parameters must ensure their specifications clearly identify the testing methodology; failure to do so risks invalidation for indefiniteness even where the underlying technology is well-understood.",
+      "legalQuestion": "Whether patent claims reciting a moisture vapor transmission rate (MVTR) range are indefinite under 35 U.S.C. § 112 when the specification identifies multiple testing methods that yield materially different results and fails to specify which method controls.",
+      "description": "The Federal Circuit affirmed the district court's finding that Cocona's waterproof membrane patent claims were invalid as indefinite because the MVTR limitation could be measured using different methods (upright vs. inverted cup) producing materially different results, and the specification did not adequately specify which method to use. This decision reinforces the requirement for patent claims to provide objective boundaries of the invention.",
+      "positiveImplications": "Competitors in materials and outdoor apparel industries gain protection from enforcement of patents with ambiguous performance metrics, as courts will invalidate claims where testing variability makes the claim scope uncertain.",
+      "negativeImplications": "Patent holders claiming performance characteristics measured by variable test methods face significant indefiniteness risk, requiring careful specification of measurement conditions in the patent to avoid invalidation.",
       "url": "https://www.courtlistener.com/opinion/11063178/cocona-inc-v-vf-outdoor-llc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "green-pet-shop-v-comfort-revolution",
@@ -84,12 +84,12 @@
       "courtKey": "cafc",
       "date": "2026-12-22",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether summary judgment of patent invalidity based on improper inventorship was proper when the named inventor's deposition testimony suggested that a Chinese factory independently developed a key claimed feature (pressure-activated cooling composition) without the inventor's direction.",
-      "description": "The Federal Circuit vacated summary judgment of invalidity based on improper inventorship and remanded, finding that genuine disputes of material fact remained regarding whether the named inventor conceived of the claimed invention, including the pressure-activation feature. The court held that the district court improperly resolved factual disputes at summary judgment.",
-      "positiveImplications": "Patent holders benefit from the court's recognition that inventorship disputes involving collaborative development with manufacturers present fact-intensive questions that generally cannot be resolved at summary judgment.",
-      "negativeImplications": "Companies challenging patents on inventorship grounds face a high bar at summary judgment even when the named inventor's own testimony suggests a third party developed key features, increasing the cost and duration of such challenges.",
+      "legalQuestion": "Whether summary judgment of invalidity based on improper inventorship was appropriate where the named inventor's deposition testimony indicated a Chinese factory independently developed a key claimed feature (pressure-activated cooling composition).",
+      "description": "The Federal Circuit vacated summary judgment of invalidity for improper inventorship of a cooling platform patent, finding that genuine disputes of material fact remained regarding whether the named inventor or the Chinese factory conceived the pressure-activation feature. The court clarified the evidentiary standard for inventorship challenges at summary judgment.",
+      "positiveImplications": "Patent holders benefit from the court's recognition that inventorship disputes involving collaborative development with manufacturers often present genuine factual questions unsuitable for summary judgment resolution.",
+      "negativeImplications": "Defendants challenging patents on inventorship grounds face a higher bar at summary judgment, even where the named inventor's own testimony suggests a third party may have contributed the key inventive feature.",
       "url": "https://www.courtlistener.com/opinion/11452793/the-green-pet-shop-enterprises-llc-v-comfort-revolution/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "cemco-v-kpsi-innovations",
@@ -99,12 +99,12 @@
       "courtKey": "cafc",
       "date": "2026-12-21",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether assignor estoppel bars not only the patent assignor but also his family members and affiliated company employees who are in privity with the assignor from raising an invalidity defense in a patent infringement action.",
-      "description": "The Federal Circuit affirmed that assignor estoppel barred the named inventor (who assigned the patents for value), his wife (a company founder/officer), and his son (an operations manager) from challenging patent validity, finding all were in privity with the assignor. The court also upheld default judgment for discovery violations and willful infringement findings with enhanced damages.",
-      "positiveImplications": "Patent assignees are well-protected by assignor estoppel, which extends to family members and close associates of the assignor who are in privity, preventing them from circumventing the estoppel doctrine through affiliated entities.",
-      "negativeImplications": "Former patent owners and their family members face broad preclusion from challenging the validity of assigned patents, even through new corporate entities, and discovery violations in such cases may result in default judgment with enhanced damages.",
+      "legalQuestion": "Whether assignor estoppel bars not only the patent assignor but also family members and affiliated companies in privity with the assignor from raising an invalidity defense, and whether the patent owner had standing despite granting an exclusive license.",
+      "description": "The Federal Circuit affirmed that assignor estoppel barred the named inventor and his family members from challenging the validity of patents assigned for value, finding privity between the inventor and his wife and son based on their roles in the infringing enterprise. The court also rejected standing challenges based on the exclusive license to a third party.",
+      "positiveImplications": "Patent assignees gain robust protection against invalidity challenges by assignors and their privies, including family members and affiliated companies, reinforcing the enforceability of patent assignments and settlement agreements.",
+      "negativeImplications": "Individuals who assign patents and their close associates face significant barriers to challenging patent validity, even through newly formed entities, expanding the reach of assignor estoppel to family members in privity.",
       "url": "https://www.courtlistener.com/opinion/11452319/cemco-llc-v-kpsi-innovations-inc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "in-re-netlist",
@@ -114,12 +114,12 @@
       "courtKey": "cafc",
       "date": "2026-11-13",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether the Board erred in finding motivation to combine prior art references when the combination would allegedly be inoperable for the purposes of the primary reference, and whether the relevant inquiry is operability for the purposes of the claimed invention rather than the prior art.",
-      "description": "The Federal Circuit affirmed the Board's obviousness determination, holding that the relevant question for motivation to combine is whether the combination would be operable for the purposes of the claimed invention, not whether it preserves all benefits of the primary reference. The court found substantial evidence supported the Board's conclusion.",
-      "positiveImplications": "Patent challengers in IPR proceedings benefit from the clarification that motivation to combine prior art requires only that the combination be operable for the claimed invention's purposes, not that it preserve all advantages of individual references.",
-      "negativeImplications": "Patent holders defending against obviousness challenges cannot rely solely on showing that a proposed combination would lose key benefits of a primary reference if the combination remains operable for the purposes of the claimed invention.",
+      "legalQuestion": "Whether the Board erred in finding motivation to combine prior art references where the combination would be inoperable for the purpose of one reference but operable for the purposes of the claimed invention.",
+      "description": "The Federal Circuit affirmed the Board's finding that Netlist's memory module patents were unpatentable as obvious, holding that the relevant inquiry for motivation to combine is whether the combination is operable for the purposes of the claimed invention, not whether it preserves all benefits of one prior art reference. This clarifies the standard for evaluating obviousness combinations in the semiconductor industry.",
+      "positiveImplications": "Companies challenging patents in IPR proceedings benefit from a clearer standard that motivation to combine prior art need only produce a combination operable for the claimed invention's purposes, not for all purposes of the individual references.",
+      "negativeImplications": "Patent holders in the semiconductor and computer memory industries face broader obviousness challenges, as the court confirmed that combinations need not preserve every advantage of individual prior art references to support a finding of motivation to combine.",
       "url": "https://www.courtlistener.com/opinion/11060596/in-re-netlist-inc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     },
     {
       "id": "pqa-v-vlsi-technology",
@@ -129,27 +129,12 @@
       "courtKey": "cafc",
       "date": "2026-12-03",
       "area": "Intellectual Property",
-      "legalQuestion": "Whether the PTO Director had authority under 35 U.S.C. § 316 and related regulations to sanction an IPR petitioner for discovery violations and misrepresentations regarding expert engagement agreements.",
-      "description": "The Federal Circuit affirmed the Director's sanctions against PQA for discovery misconduct and misrepresentations about its expert engagement agreement in IPR proceedings. The court held that the Director possessed statutory and regulatory authority to require discovery and impose sanctions, and substantial evidence supported the misconduct findings.",
-      "positiveImplications": "Patent holders benefit from the PTO's ability to sanction IPR petitioners for discovery abuse and misrepresentations, providing a check against bad-faith challenges to patent validity.",
-      "negativeImplications": "IPR petitioners face sanctions risk for discovery violations and misrepresentations regarding expert arrangements, requiring careful compliance with discovery obligations and accurate representations to the Board.",
+      "legalQuestion": "Whether the PTO Director has authority under 35 U.S.C. § 316 and related regulations to sanction IPR petitioners for discovery violations and misrepresentations regarding expert engagement, and whether substantial evidence supported the sanctions imposed.",
+      "description": "The Federal Circuit affirmed the Director's sanctions against PQA for discovery misconduct and misrepresentations about its expert engagement agreement in IPR proceedings challenging VLSI's patents. The court confirmed the Director's broad authority to impose sanctions for abuse of process in IPR proceedings.",
+      "positiveImplications": "Patent holders benefit from the Director's confirmed authority to sanction abusive IPR petitioners, providing a deterrent against bad-faith filings and discovery misconduct in post-issuance proceedings.",
+      "negativeImplications": "IPR petitioners face meaningful sanction risk for discovery violations and misrepresentations, though the court confirmed that sanctions short of termination may be the appropriate remedy even for significant misconduct.",
       "url": "https://www.courtlistener.com/opinion/11216027/patent-quality-assurance-llc-v-vlsi-technology-llc/",
-      "lastUpdated": "2027-01-01"
-    },
-    {
-      "id": "epic-tech-v-pen-tech",
-      "caseName": "Epic Tech, LLC v. Pen-Tech Associates, Inc.",
-      "docketNumber": "No. 25-1624",
-      "court": "Federal Circuit",
-      "courtKey": "cafc",
-      "date": "2026-12-09",
-      "area": "Intellectual Property",
-      "legalQuestion": "Whether a district court must provide sufficient detail in denying sanctions under Rule 11 and attorneys' fees under 35 U.S.C. § 285 when a patent holder continued litigation after related patents were rejected under § 101 and a related patent was invalidated in another district court.",
-      "description": "The Federal Circuit vacated the denial of sanctions and fee-shifting motions, finding the district court failed to provide sufficient reasoning for meaningful appellate review. The case involved a patent holder that continued to assert a patent after the PTO rejected claims in related applications under § 101 and another court invalidated a related patent under Alice.",
-      "positiveImplications": "Accused infringers benefit from the Federal Circuit's requirement that district courts articulate detailed reasoning when denying fee petitions and sanctions motions, potentially increasing accountability for patent assertions of questionable merit.",
-      "negativeImplications": "Patent holders who assert patents despite § 101 rejections of related applications face heightened risk of sanctions and fee-shifting, as courts must now meaningfully engage with these arguments rather than summarily denying them.",
-      "url": "https://www.courtlistener.com/opinion/11423499/epic-tech-llc-v-pen-tech-associates-inc/",
-      "lastUpdated": "2027-01-01"
+      "lastUpdated": "2027-01-02"
     }
   ]
 }
